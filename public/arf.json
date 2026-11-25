@@ -1212,7 +1212,7 @@
             {
               "name": "MarkMonitor Whois Search",
               "type": "url",
-              "url": "https://domains.markmonitor.com/whois/",
+              "url": "https://whois-webform.markmonitor.com/whois/",
               "description": "ICANN-accredited registrar and brand protection company offering WHOIS lookup and domain management services. Exclusively serves corporate clients including major global brands.",
               "status": "live",
               "pricing": "paid",
@@ -2327,7 +2327,7 @@
             {
               "name": "FortiGuard Reputation Service",
               "type": "url",
-              "url": "https://fortiguard.com/iprep",
+              "url": "https://www.fortiguard.com/iprep",
               "description": "Fortinet's IP reputation service aggregating malicious source IP data from global threat sensors and collaborators. Blocks botnets, DDoS sources, and IPs associated with phishing, scanning, and malware.",
               "status": "live",
               "pricing": "free",
@@ -5277,7 +5277,7 @@
             {
               "name": "ExoneraTor",
               "type": "url",
-              "url": "https://exonerator.torproject.org/",
+              "url": "https://metrics.torproject.org/exonerator.html",
               "description": "Tool for checking if an IP address belonged to Tor at a specific date.",
               "status": "live",
               "pricing": "free",
@@ -6817,7 +6817,7 @@
                 {
                   "name": "Facebook Live Map",
                   "type": "url",
-                  "url": "https://facebook.com/live"
+                  "url": "https://www.facebook.com/watch/live/"
                 },
                 {
                   "name": "LiveLeak (D)",
@@ -6856,9 +6856,9 @@
                   "url": "javascript:(function(){a=ytplayer.config.args.storyboard_spec;if(!a){alert(\"Sorry we cannot process this YouTube video. Could you please try another one\");exit();}b=a.split(\"|\");base=b[0].split(\"$\")[0]+\"2/M\";c=b[3].split(\"%23\");sigh=c[c.length-1];var imgs=\"\";t=ytplayer.config.args.length_seconds;n=Math.ceil(c[2]/(c[3]*c[4]));for(i=0;i<n;i++){imgs+=\"<PICTURE='\"+base+i+\".jpg%3Fsigh=\"+sigh+\"'><br/>\";}var title=ytplayer.config.args.title;msg=\"<body style='background-color:#444;color:#eee;margin:20px%20auto;width:90%;text-align:center'%3E%3Ch2%3ETITLE%3C/h2%3E%3Cdiv%3EIMAGES%3C/div%3E%3Cbr/%3E%3Cem%3E%3Ca%20href='http://labnol.org/?p=28217'%20style='text-decoration:none;color:#fff;font-style:bold'%3EPrinted%20using%20the%20YouTube%20bookmarklet.%3C/a%3E%3C/em%3E%3C/body%3E%22;msg=msg.replace(%22TITLE%22,title).replace(%22IMAGES%22,imgs).replace(/PICTURE/g,%22img%20src%22);var%20labnol=window.open();labnol.document.open();labnol.document.write(msg);labnol.document.close();})();"
                 },
                 {
-                  "name": "Frame by Frame for YouTube (T)",
+                  "name": "Frame by Frame (T)",
                   "type": "url",
-                  "url": "https://chrome.google.com/webstore/detail/frame-by-frame-for-youtub/elkadbdicdciddfkdpmaolomehalghio?hl=en-GB"
+                  "url": "https://chromewebstore.google.com/detail/frame-by-frame/cclnaabdfgnehogonpeddbgejclcjneh"
                 },
                 {
                   "name": "TubeChop",
@@ -8061,7 +8061,7 @@
             {
               "name": "Unfurl",
               "type": "url",
-              "url": "https://github.com/obsidianforensics/unfurl",
+              "url": "https://github.com/RyanDFIR/unfurl",
               "description": "Forensic parser that extracts and visualizes metadata components embedded in URLs.",
               "status": "live",
               "pricing": "free",
@@ -10385,7 +10385,7 @@
             {
               "name": "CrimeReports.com",
               "type": "url",
-              "url": "https://crimereports.com",
+              "url": "https://cityprotect.com/",
               "description": "Real-time crime reporting map aggregating incident data from law enforcement agencies. Interactive map with searchable crime statistics.",
               "status": "live",
               "pricing": "free",
@@ -11073,7 +11073,7 @@
             {
               "name": "US Federal Election Commission",
               "type": "url",
-              "url": "https://fec.gov/data",
+              "url": "https://www.fec.gov/",
               "description": "Official Federal Election Commission data portal. Searchable federal campaign finance disclosures and election data.",
               "status": "live",
               "pricing": "free",
@@ -11897,7 +11897,7 @@
             {
               "name": "Companies House",
               "type": "url",
-              "url": "https://beta.companieshouse.gov.uk/",
+              "url": "https://find-and-update.company-information.service.gov.uk/",
               "description": "Official UK government company registry for England, Wales, Scotland, and Northern Ireland. Provides free access to company filings, officers, and registration details.",
               "status": "live",
               "pricing": "free",
@@ -14736,7 +14736,7 @@
             {
               "name": "NewsBrief",
               "type": "url",
-              "url": "https://emm.newsbrief.eu/NewsBrief/clusteredition/en/latest.html"
+              "url": "https://media-monitor.europa.eu/home"
             },
             {
               "name": "AllYouCanRead.com",
@@ -14823,7 +14823,7 @@
             {
               "name": "Google Custom Search Engine",
               "type": "url",
-              "url": "https://cse.google.com/cse/"
+              "url": "https://programmablesearchengine.google.com/about/"
             },
             {
               "name": "pagodo - Passive Google Dork (T)",
@@ -15562,7 +15562,7 @@
             {
               "name": "Wayback Machine Chrome Extension",
               "type": "url",
-              "url": "https://chrome.google.com/webstore/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak",
+              "url": "https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak",
               "description": "Browser extension that detects missing pages and loads historical versions from the Wayback Machine.",
               "status": "live",
               "pricing": "free",
@@ -15708,7 +15708,7 @@
             {
               "name": "Databases.Today",
               "type": "url",
-              "url": "https://databases.today/",
+              "url": "https://snusbase.ge/",
               "description": "Breach data discovery portal indexing exposed databases and leaked credential collections.",
               "status": "degraded",
               "pricing": "freemium",
@@ -16052,7 +16052,7 @@
             {
               "name": "Wiktionary",
               "type": "url",
-              "url": "https://en.wiktionary.org/",
+              "url": "https://en.wiktionary.org/wiki/Wiktionary:Main_Page",
               "description": "Collaborative multilingual dictionary and translation reference hosted by the Wikimedia ecosystem.",
               "status": "degraded",
               "pricing": "free",
@@ -17529,7 +17529,7 @@
             {
               "name": "SciCheck",
               "type": "url",
-              "url": "https://factcheck.org/scicheck/",
+              "url": "https://www.factcheck.org/scicheck/",
               "description": "FactCheck.org section dedicated to scientific and health misinformation analysis.",
               "status": "live",
               "pricing": "free",
@@ -17569,7 +17569,7 @@
             {
               "name": "Stop Fake Tools",
               "type": "url",
-              "url": "http://www.stopfake.org/",
+              "url": "http://www.stopfake.org/en/main",
               "description": "Ukrainian anti-disinformation initiative publishing fact-checks, analysis, and media literacy resources.",
               "status": "live",
               "pricing": "free",
@@ -17857,14 +17857,14 @@
           "type": "folder",
           "children": [
             {
-              "name": "Bitcoin Abuse Database",
+              "name": "Crypto Chain Abuse Database",
               "type": "url",
-              "url": "https://bitcoinabuse.com/",
-              "description": "Community-curated Bitcoin address abuse database tracking addresses associated with ransomware, fraud, scams, and illicit activities.",
+              "url": "https://chainabuse.com/reports",
+              "description": "Community-curated Bitcoin & other cryptocurrency address abuse database tracking addresses associated with ransomware, fraud, scams, and illicit activities.",
               "status": "live",
               "pricing": "free",
-              "bestFor": "Identifying Bitcoin addresses linked to scams and ransomware",
-              "input": "Bitcoin address to search against abuse reports",
+              "bestFor": "Identifying crypto addresses linked to scams and ransomware",
+              "input": "Crypto address/URL/IP/Email/phone/keyword to search against abuse reports",
               "output": "Abuse reports, report dates, reporter comments, associated crime type classifications",
               "opsec": "passive",
               "opsecNote": "Public abuse reports from community; service noted to have received 75% spam in past operations. Use with caution for investigative confidence.",
@@ -18455,7 +18455,7 @@
         {
           "name": "Craigslist",
           "type": "url",
-          "url": "https://charlotte.craigslist.org/",
+          "url": "https://craigslist.org/",
           "description": "One of the largest free online classifieds platforms in the US, covering jobs, housing, for sale, services, and community posts organized by metropolitan area.",
           "status": "live",
           "pricing": "free",
@@ -18751,7 +18751,7 @@
             {
               "name": "Firebug (T)",
               "type": "url",
-              "url": "https://getfirebug.com/downloads/",
+              "url": "https://getfirebug.com/index.html/",
               "description": "Former Firefox debugging extension that has been retired, with core functionality absorbed into modern Firefox Developer Tools.",
               "status": "degraded",
               "pricing": "free",
@@ -19213,7 +19213,7 @@
             {
               "name": "Slash",
               "type": "url",
-              "url": "https://github.com/redc86/slash",
+              "url": "https://github.com/theahmadov/slash",
               "description": "Automated OSINT tool for username enumeration across 187+ social media platforms, forums, and pastebin searches with phone/email extraction.",
               "status": "live",
               "pricing": "free",
@@ -19351,9 +19351,9 @@
               "deprecated": true
             },
             {
-              "name": "Microsoft Flow",
+              "name": "Microsoft Power Automate",
               "type": "url",
-              "url": "https://flow.microsoft.com/en-us/",
+              "url": "https://make.powerautomate.com/en-us/",
               "description": "Microsoft cloud workflow automation platform enabling complex multi-step processes with 1000+ pre-built connectors for integrating OSINT workflows.",
               "status": "live",
               "pricing": "freemium",
@@ -20075,7 +20075,7 @@
             {
               "name": "DuckDuckGo AI Chat",
               "type": "url",
-              "url": "https://duckduckgo.com/aichat",
+              "url": "https://duck.ai/chat",
               "description": "Privacy-focused AI chat interface by DuckDuckGo that proxies conversations through multiple LLMs without tying them to user identity or storing them.",
               "status": "live",
               "pricing": "free",
@@ -21203,7 +21203,7 @@
             {
               "name": "ThreatIngestor (T)",
               "type": "url",
-              "url": "https://github.com/InQuest/ThreatIngestor",
+              "url": "https://github.com/pedramamini/ThreatIngestor",
               "description": "Modular IOC ingestion platform for automated threat indicator extraction from multiple sources.",
               "status": "live",
               "pricing": "free",
@@ -22094,15 +22094,15 @@
                   "deprecated": false
                 },
                 {
-                  "name": "Freenet Project (T)",
+                  "name": "Hyphanet (T)",
                   "type": "url",
-                  "url": "https://freenetproject.org/pages/download.html",
-                  "description": "Decentralized, censorship-resistant peer-to-peer network (rebranded Hyphanet) for anonymous file sharing and publishing without central servers.",
+                  "url": "https://www.hyphanet.org/pages/download.html",
+                  "description": "Decentralized, censorship-resistant peer-to-peer network (formerly Freenet) for anonymous file sharing and publishing without central servers.",
                   "status": "live",
                   "pricing": "free",
                   "bestFor": "Anonymous file sharing, censorship-resistant publishing, distributed data storage",
-                  "input": "Freenet/Hyphanet client installation",
-                  "output": "Access to Freenet network content and anonymous publishing capability",
+                  "input": "Hyphanet/Freenet client installation",
+                  "output": "Access to Hyphanet network content and anonymous publishing capability",
                   "opsec": "passive",
                   "opsecNote": "Fully decentralized with no central server; anonymization depends on network size and configuration.",
                   "localInstall": true,
@@ -22116,7 +22116,7 @@
                 {
                   "name": "I2P Anonymous Network (T)",
                   "type": "url",
-                  "url": "https://geti2p.net/en/",
+                  "url": "https://i2p.net/en/",
                   "description": "Garlic-routing overlay network designed for anonymous internal communications and services, with support for email, torrents, and web browsing.",
                   "status": "live",
                   "pricing": "free",
