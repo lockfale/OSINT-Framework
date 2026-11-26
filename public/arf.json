@@ -5713,7 +5713,7 @@
             {
               "name": "IP Logger",
               "type": "url",
-              "url": "https://iplogger.com/",
+              "url": "https://iplogger.org/",
               "description": "IP logging and URL shortening service tracking visitor IP, location, and browser data.",
               "status": "live",
               "pricing": "free",
@@ -7241,7 +7241,7 @@
             {
               "name": "Inflact Instagram Viewer (Anonymous)",
               "type": "url",
-              "url": "https://inflact.com/instagram-viewer/profile/",
+              "url": "https://inflact.com/instagram-profile-viewer/"
               "description": "Anonymous Instagram viewer for browsing public profiles, stories, and posts without authenticating to Instagram directly.",
               "status": "live",
               "pricing": "freemium",
@@ -9611,7 +9611,7 @@
         {
           "name": "Tantan (R)",
           "type": "url",
-          "url": "https://int.tantanapp.com",
+          "url": "https://thetantanapp.com",
           "description": "Swipe-based Asian-focused dating app with geolocation and algorithmic profile recommendations.",
           "status": "live",
           "pricing": "freemium",
@@ -10711,7 +10711,7 @@
             {
               "name": "Gov Data Canada",
               "type": "url",
-              "url": "https://open.canada.ca/data/en/dataset",
+              "url": "https://search.open.canada.ca/opendata/",
               "description": "Government of Canada Open Data Portal. Federal open data including demographics, business info, and statistics.",
               "status": "live",
               "pricing": "free",
@@ -11351,7 +11351,7 @@
             {
               "name": "OpenScreening",
               "type": "url",
-              "url": "https://resources.linkurious.com/openscreening",
+              "url": "https://linkurious.com/",
               "description": "Free graph-based PEP and sanctions screening tool by Linkurious that visualizes connections across persons of interest using OpenSanctions and ICIJ data.",
               "status": "live",
               "pricing": "free",
@@ -11457,9 +11457,9 @@
           ]
         },
         {
-          "name": "Public Records?",
+          "name": "SeachSystems Public Records Directory",
           "type": "url",
-          "url": "https://publicrecords.searchsystems.net/"
+          "url": "https://www.searchsystems.net/"
         },
         {
           "name": "The World Bank Open Data Catalog",
@@ -11513,7 +11513,7 @@
             {
               "name": "Ukraine PEP Register (D)",
               "type": "url",
-              "url": "https://pep.org.ua/en/",
+              "url": "https://pep.org.ua/",
               "description": "Formerly a database of Ukrainian politically exposed persons maintained by civil society. Now redirects to a static wartime advocacy page.",
               "status": "down",
               "pricing": "free",
@@ -14021,7 +14021,7 @@
             {
               "name": "Mojeek",
               "type": "url",
-              "url": "https://mojeek.com/",
+              "url": "https://www.mojeek.com/",
               "status": "live",
               "pricing": "free/freemium",
               "description": "Independent UK-based search engine with its own crawler and index. Privacy-focused with no user tracking since 2006. Supports advanced search operators.",
@@ -14706,7 +14706,7 @@
             {
               "name": "Google News Search",
               "type": "url",
-              "url": "https://news.google.com/news/advanced_news_search?"
+              "url": "https://news.google.com/"
             },
             {
               "name": "Flipboard",
@@ -16541,7 +16541,7 @@
                     {
                       "name": "LINE (T)",
                       "type": "url",
-                      "url": "https://line.me/",
+                      "url": "https://www.line.me/",
                       "status": "live",
                       "pricing": "free",
                       "description": "Messaging app with 200M+ users, dominant in Asia. User search and public profile visibility.",
@@ -18223,7 +18223,7 @@
             {
               "name": "Monero Blocks",
               "type": "url",
-              "url": "https://localmonero.co/blocks/",
+              "url": "https://moneroblocks.info/",
               "description": "Monero blockchain explorer displaying blocks, transactions, and network statistics for the privacy-focused Monero cryptocurrency.",
               "status": "live",
               "pricing": "free",
@@ -19093,7 +19093,7 @@
             {
               "name": "Vector (T)",
               "type": "url",
-              "url": "https://github.com/thesaderror/vector",
+              "url": "https://github.com/theahmadov/vector",
               "description": "Python-based OSINT tool that gathers social media accounts, finds locations, contact information, and performs leak database searches with graph-based data visualization.",
               "status": "down",
               "pricing": "free",
@@ -20497,7 +20497,7 @@
             {
               "name": "OPSWAT Meta Defender",
               "type": "url",
-              "url": "https://metadefender.opswat.com/#!/",
+              "url": "https://metadefender.com/",
               "description": "Multi-engine malware scanning service using 20+ antivirus engines with advanced threat analysis, content disarm & reconstruction, and emulation-based detection for zero-day threats.",
               "status": "live",
               "pricing": "freemium",
@@ -20557,7 +20557,7 @@
             {
               "name": "MetaDefender",
               "type": "url",
-              "url": "https://metadefender.opswat.com/",
+              "url": "https://metadefender.com/",
               "description": "OPSWAT's cloud-based multi-engine malware scanning platform with advanced threat detection using 30+ antivirus engines, CDR technology, and behavioral analysis.",
               "status": "live",
               "pricing": "freemium",
@@ -21072,7 +21072,7 @@
             {
               "name": "Packet Storm",
               "type": "url",
-              "url": "https://packetstormsecurity.com/"
+              "url": "https://packetstorm.news"
             }
           ]
         },
@@ -22254,7 +22254,7 @@
                 {
                   "name": "JonDonym",
                   "type": "url",
-                  "url": "https://ip-check.info/?lang=en",
+                  "url": "https://www.ip-check.info/?lang=en",
                   "description": "Anonymization verification tool from the JonDonym project that checks IP, browser headers, cookies, and other identifiers for privacy leaks.",
                   "status": "live",
                   "pricing": "free",
@@ -22734,7 +22734,7 @@
             {
               "name": "Credit Freeze",
               "type": "url",
-              "url": "https://inteltechniques.com/blog/2018/09/28/complete-credit-freeze-tutorial-update/",
+              "url": "https://inteltechniques.com/freeze",
               "description": "Intel Techniques tutorial covering the complete process for freezing credit at all major and specialty bureaus to prevent identity theft and data broker access.",
               "status": "live",
               "pricing": "free",
@@ -22812,10 +22812,10 @@
               "deprecated": false
             },
             {
-              "name": "Panopticlick",
+              "name": "Cover Your Tracks",
               "type": "url",
-              "url": "https://panopticlick.eff.org/",
-              "description": "EFF browser fingerprinting test (now Cover Your Tracks at coveryourtracks.eff.org) that measures how uniquely identifiable your browser is across the web.",
+              "url": "https://coveryourtracks.eff.org/",
+              "description": "EFF browser fingerprinting test that measures how uniquely identifiable your browser is across the web.",
               "status": "live",
               "pricing": "free",
               "bestFor": "Measuring browser fingerprint uniqueness, testing tracker blocking effectiveness",
@@ -23012,7 +23012,7 @@
             {
               "name": "Burp Suite (T)",
               "type": "url",
-              "url": "https://portswigger.net/burp/download.html",
+              "url": "https://portswigger.net/burp",
               "description": "Integrated web application security testing platform with proxy, scanner, and manual testing tools for vulnerability assessment.",
               "status": "live",
               "pricing": "freemium",
