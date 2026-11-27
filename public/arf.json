@@ -16521,7 +16521,7 @@
                     {
                       "name": "Yik Yak (T)",
                       "type": "url",
-                      "url": "https://www.yikyak.com/",
+                      "url": "https://yikyak.com/",
                       "status": "live",
                       "pricing": "free",
                       "description": "Anonymous location-based social network. Public posts visible by location, useful for community sentiment and event tracking.",
@@ -16973,7 +16973,7 @@
             {
               "name": "Tor Download (T)",
               "type": "url",
-              "url": "https://www.torproject.org/download/",
+              "url": "https://download.torproject.org/",
               "description": "Official Tor Project distribution page for Tor Browser and related anonymity tooling.",
               "status": "live",
               "pricing": "free",
