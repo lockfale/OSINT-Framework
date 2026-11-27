@@ -299,7 +299,7 @@
             {
               "name": "Tinder Usernames (M)",
               "type": "url",
-              "url": "https://www.gotinder.com/@%3Cusername%3E",
+              "url": "https://tinder.com/@%3Cusername%3E",
               "description": "Accesses a Tinder user's public web profile via their username. The gotinder.com domain redirects to tinder.com.",
               "status": "live",
               "pricing": "free",
@@ -1230,9 +1230,9 @@
               "deprecated": false
             },
             {
-              "name": "easyWhois",
+              "name": "DomainHelp (formerly easyWhois)",
               "type": "url",
-              "url": "https://www.easywhois.com/",
+              "url": "https://app.domainhelp.com/",
               "description": "Free domain WHOIS lookup and DNS tools service. Now operated under the DomainHelp platform, providing domain registration information and DNS lookups.",
               "status": "live",
               "pricing": "free",
@@ -2427,7 +2427,7 @@
             {
               "name": "BlueCoat WebPulse",
               "type": "url",
-              "url": "https://sitereview.bluecoat.com/sitereview.jsp",
+              "url": "https://sitereview.bluecoat.com/#/",
               "description": "Web reputation filtering service rating URLs with 50+ language support. Processes 180+ million rating requests daily with Dynamic Link Analysis for attack injection detection.",
               "status": "live",
               "pricing": "free",
@@ -2527,7 +2527,7 @@
             {
               "name": "Webroot BrightCloud URL/IP Lookup",
               "type": "url",
-              "url": "https://www.brightcloud.com/tools/url-ip-lookup.php",
+              "url": "https://support.threatintel.opentext.com/tools/url-ip-lookup.php",
               "description": "Web classification and reputation tool providing URL/IP threat and content analysis. Uses machine learning reputation scoring across 82 content categories with IP risk tiering.",
               "status": "live",
               "pricing": "free",
@@ -3125,7 +3125,7 @@
             {
               "name": "Ewhois",
               "type": "url",
-              "url": "https://www.ewhois.com/",
+              "url": "https://ewhois.com/",
               "description": "Web WHOIS lookup utility for registration, registrar, and nameserver details.",
               "status": "live",
               "pricing": "free",
@@ -5019,7 +5019,7 @@
             {
               "name": "Onyphe",
               "type": "url",
-              "url": "https://www.onyphe.io/",
+              "url": "https://www.onyphe.com/",
               "description": "Cyber defense search engine with internet scanning, threat intelligence, and attack surface management.",
               "status": "live",
               "pricing": "freemium",
@@ -6868,7 +6868,7 @@
                 {
                   "name": "YouTube Data Tools",
                   "type": "url",
-                  "url": "https://tools.digitalmethods.net/netvizz/youtube/"
+                  "url": "https://ytdt.digitalmethods.net/",
                 },
                 {
                   "name": "Hooktube",
@@ -8405,7 +8405,7 @@
             {
               "name": "VK",
               "type": "url",
-              "url": "https://vk.com/",
+              "url": "https://vk.ru/",
               "description": "Largest Russian-language social network with features similar to Facebook. Supports user search and direct profile access.",
               "status": "live",
               "pricing": "free",
@@ -8465,7 +8465,7 @@
             {
               "name": "Share Secret Feedback (M)",
               "type": "url",
-              "url": "https://secreto.site/en/%3Cuser_id%3E",
+              "url": "https://secreto.site/",
               "description": "Anonymous feedback and messaging platform where users collect candid messages from friends and coworkers. Supports 30+ languages and integrates with WhatsApp, Instagram, Snapchat, and Twitter.",
               "status": "live",
               "pricing": "free",
@@ -9277,7 +9277,7 @@
             {
               "name": "Ancestry.com",
               "type": "url",
-              "url": "https://www.ancestry.com/search/",
+              "url": "https://www.ancestry.com/search",
               "description": "World's largest genealogy platform with over 40 billion historical records including census, immigration, military, and vital records across 80+ countries.",
               "status": "live",
               "pricing": "freemium",
@@ -9631,7 +9631,7 @@
         {
           "name": "AdultFriendFinder",
           "type": "url",
-          "url": "https://www.adultfriendfinder.com",
+          "url": "https://adultfriendfinder.com",
           "description": "Adult-oriented social and dating platform with searchable profiles and preference-driven discovery.",
           "status": "live",
           "pricing": "freemium",
@@ -9805,9 +9805,9 @@
               "deprecated": false
             },
             {
-              "name": "Numberway",
+              "name": "ThisNumber",
               "type": "url",
-              "url": "https://www.numberway.com/",
+              "url": "https://www.thisnumber.com/",
               "description": "Reverse phone lookup resource used to resolve ownership and location context from a phone number.",
               "status": "live",
               "pricing": "freemium",
@@ -9949,7 +9949,7 @@
         {
           "name": "Phone Validator",
           "type": "url",
-          "url": "https://www.phonevalidator.com/index.aspx",
+          "url": "https://www.phonevalidator.com/",
           "description": "Number-validation utility focused on format, line-type, and carrier checks.",
           "status": "live",
           "pricing": "free",
@@ -9969,7 +9969,7 @@
         {
           "name": "Phonerator",
           "type": "url",
-          "url": "https://www.martinvigo.com/phonerator/",
+          "url": "https://www.martinvigo.com/tools/phonerator/",
           "description": "Phone number generation and testing utility for telephony research workflows.",
           "status": "live",
           "pricing": "free",
@@ -10029,7 +10029,7 @@
         {
           "name": "Data24-7 (R)",
           "type": "url",
-          "url": "https://www.data24-7.com/signup.php",
+          "url": "https://www.data247.com/register/main",
           "description": "Commercial data enrichment provider supporting phone-based identity and risk intelligence lookups.",
           "status": "live",
           "pricing": "paid",
@@ -11351,7 +11351,7 @@
             {
               "name": "OpenScreening",
               "type": "url",
-              "url": "https://linkurious.com/",
+              "url": "https://resources.linkurious.com/openscreening",
               "description": "Free graph-based PEP and sanctions screening tool by Linkurious that visualizes connections across persons of interest using OpenSanctions and ICIJ data.",
               "status": "live",
               "pricing": "free",
@@ -11479,7 +11479,7 @@
         {
           "name": "Open-Data-Portal M\u00fcnchen (German)",
           "type": "url",
-          "url": "https://www.opengov-muenchen.de/"
+          "url": "https://opendata.muenchen.de/"
         },
         {
           "name": "Searchable FCC ID Database",
@@ -12593,7 +12593,7 @@
             {
               "name": "OpenSeaMap - The free nautical chart",
               "type": "url",
-              "url": "https://www.openseamap.org",
+              "url": "https://openseamap.org",
               "description": "Open nautical chart map built on collaborative maritime data for ports, aids to navigation, and coastal context.",
               "status": "live",
               "pricing": "free",
@@ -12811,7 +12811,7 @@
             {
               "name": "SunCalc",
               "type": "url",
-              "url": "https://suncalc.net/",
+              "url": "https://.suncalc.net/",
               "opsec": "passive",
               "opsecNote": "Uses open-source mapping/geospatial data and does not directly interact with the target.",
               "localInstall": false,
@@ -12831,7 +12831,7 @@
             {
               "name": "SunCalc",
               "type": "url",
-              "url": "https://suncalc.org/",
+              "url": "https://www.suncalc.org/",
               "opsec": "passive",
               "opsecNote": "Uses open-source mapping/geospatial data and does not directly interact with the target.",
               "localInstall": false,
@@ -13611,7 +13611,7 @@
         {
           "name": "NEXRAD Data Inventory Search",
           "type": "url",
-          "url": "https://www.ncdc.noaa.gov/nexradinv/",
+          "url": "https://www.ncei.noaa.gov/nexradinv/",
           "opsec": "passive",
           "opsecNote": "Uses open-source mapping/geospatial data and does not directly interact with the target.",
           "localInstall": false,
@@ -13621,7 +13621,7 @@
           "api": true,
           "invitationOnly": false,
           "deprecated": false,
-          "description": "NOAA/NCDC index for searching archived NEXRAD radar datasets.",
+          "description": "NOAA/NCEI index for searching archived NEXRAD radar datasets.",
           "status": "live",
           "pricing": "free",
           "bestFor": "Locating radar archives for weather-event correlation",
@@ -14503,10 +14503,10 @@
               "deprecated": true
             },
             {
-              "name": "US Gov Publishing Office - FDsys",
+              "name": "US Gov Publishing Office - GovInfo (formerly FDsys)",
               "type": "url",
               "url": "https://www.gpo.gov/fdsys/",
-              "description": "Legacy US Government Publishing Office document system (FDsys) that has been superseded by GovInfo (govinfo.gov); the URL now redirects to the modernized GovInfo platform.",
+              "description": "US Government Publishing Office document system that superseded FDsys (govinfo.gov).",
               "status": "live",
               "pricing": "free",
               "bestFor": "US federal government publications, congressional records, and regulatory documents (use GovInfo instead)",
@@ -15872,7 +15872,7 @@
             {
               "name": "Bing Translate",
               "type": "url",
-              "url": "https://translator.bing.com/",
+              "url": "https://www.bing.com/translator",
               "description": "Microsoft's neural translation service for text and web content across 100+ languages.",
               "status": "live",
               "pricing": "free",
@@ -16419,9 +16419,9 @@
                       "deprecated": false
                     },
                     {
-                      "name": "Riot.im - Communicate, your way (T)",
+                      "name": "Element (T)",
                       "type": "url",
-                      "url": "https://riot.im/",
+                      "url": "https://element.io/",
                       "status": "live",
                       "pricing": "free",
                       "description": "Open-source Matrix client for decentralized messaging. Limited public data but useful for community monitoring.",
@@ -16501,7 +16501,7 @@
                     {
                       "name": "Kik (T)",
                       "type": "url",
-                      "url": "https://www.kik.com/",
+                      "url": "https://kik.com/",
                       "status": "live",
                       "pricing": "free",
                       "description": "Messaging app with 300M+ registered users. Public username search and profile visibility.",
@@ -20271,15 +20271,15 @@
               "deprecated": false
             },
             {
-              "name": "#totalhash",
+              "name": "Cymru Malware Hash Registry",
               "type": "url",
-              "url": "https://totalhash.cymru.com/",
+              "url": "https://hash.cymru.com/",
               "description": "Malware Hash Registry that searches against 30+ antivirus databases to validate malware hashes with detection percentage results. Updated daily.",
               "status": "live",
               "pricing": "free",
               "bestFor": "Hash validation against 30+ AV engines with detection percentages",
-              "input": "MD5 or SHA-1 hash",
-              "output": "Detection percentage, last seen timestamp, signature matches from AV databases",
+              "input": "MD5, SHA-1, or SHA-256 hash",
+              "output": "Antiviru Detection percentage & last seen timestamp",
               "opsec": "passive",
               "opsecNote": "No registration required; read-only hash lookups leave minimal traces",
               "localInstall": false,
@@ -20980,7 +20980,7 @@
             {
               "name": "Secunia",
               "type": "url",
-              "url": "https://secuniaresearch.flexerasoftware.com/community/research/"
+              "url": "https://www.flexera.com/products/security/software-vulnerability-advisories",
             },
             {
               "name": "Australian Cyber Security Centre",
@@ -21229,7 +21229,7 @@
             {
               "name": "SecAI.ai",
               "type": "url",
-              "url": "https://secai.ai/research",
+              "url": "https://i.secai.ai/research",
               "description": "Security research platform providing threat intelligence, vulnerability analysis, and cybersecurity insights with focus on emerging threats.",
               "status": "live",
               "pricing": "free",
@@ -22774,7 +22774,7 @@
             {
               "name": "Social Media Fingerprint",
               "type": "url",
-              "url": "https://robinlinus.github.io/socialmedia-leak/",
+              "url": "https://robinlinus.com/socialmedia-leak/",
               "description": "Browser-based tool that detects which social media platforms you are currently logged into by exploiting cross-origin image loading timing differences.",
               "status": "live",
               "pricing": "free",
@@ -22794,7 +22794,7 @@
             {
               "name": "Privacy Tools",
               "type": "url",
-              "url": "https://www.privacytools.io/",
+              "url": "https://privacytools.io/",
               "description": "Privacy-focused tool recommendation site covering encrypted messaging, VPNs, browsers, operating systems, and email providers; now largely redirects to Privacy Guides.",
               "status": "live",
               "pricing": "free",
