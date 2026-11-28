@@ -23148,6 +23148,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "List & Table Scraper (T)",
+              "type": "url",
+              "url": "https://skillmerc.com/list-table-scraper/",
+              "description": "Chrome and Firefox extension that finds the table or list on the open page and saves it as CSV, Excel or JSON, with no selectors. Can follow Next pages and infinite scroll (3 pages per run free, up to 500 with Pro).",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Saving a table or result list from a web page as a spreadsheet for your notes",
+              "input": "An open web page with a table or list",
+              "output": "CSV, Excel .xlsx or JSON file",
+              "opsec": "active",
+              "opsecNote": "Reading the open page sends nothing. Crawl pages loads further pages of the same site from your own browser and IP address.",
+              "localInstall": true,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
