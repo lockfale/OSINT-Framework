@@ -10681,6 +10681,25 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },{
+              "name": "Epstein Files Text Archive",
+              "type": "url",
+              "url": "https://epsteind.com/",
+              "description": "Full-text search of DOJ Epstein Library documents, including the data sets, court records and FOIA releases.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Searching the text of the DOJ Epstein releases",
+              "input": "Keyword, phrase, EFTA number",
+              "output": "Document text with links to the original PDFs",
+              "opsec": "passive",
+              "opsecNote": "Public records search; no account needed",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
