@@ -299,7 +299,7 @@
             {
               "name": "Tinder Usernames (M)",
               "type": "url",
-              "url": "https://www.gotinder.com/@%3Cusername%3E",
+              "url": "https://tinder.com/@%3Cusername%3E",
               "description": "Accesses a Tinder user's public web profile via their username. The gotinder.com domain redirects to tinder.com.",
               "status": "live",
               "pricing": "free",
@@ -1212,7 +1212,7 @@
             {
               "name": "MarkMonitor Whois Search",
               "type": "url",
-              "url": "https://domains.markmonitor.com/whois/",
+              "url": "https://whois-webform.markmonitor.com/whois/",
               "description": "ICANN-accredited registrar and brand protection company offering WHOIS lookup and domain management services. Exclusively serves corporate clients including major global brands.",
               "status": "live",
               "pricing": "paid",
@@ -1230,9 +1230,9 @@
               "deprecated": false
             },
             {
-              "name": "easyWhois",
+              "name": "DomainHelp (formerly easyWhois)",
               "type": "url",
-              "url": "https://www.easywhois.com/",
+              "url": "https://app.domainhelp.com/",
               "description": "Free domain WHOIS lookup and DNS tools service. Now operated under the DomainHelp platform, providing domain registration information and DNS lookups.",
               "status": "live",
               "pricing": "free",
@@ -2327,7 +2327,7 @@
             {
               "name": "FortiGuard Reputation Service",
               "type": "url",
-              "url": "https://fortiguard.com/iprep",
+              "url": "https://www.fortiguard.com/iprep",
               "description": "Fortinet's IP reputation service aggregating malicious source IP data from global threat sensors and collaborators. Blocks botnets, DDoS sources, and IPs associated with phishing, scanning, and malware.",
               "status": "live",
               "pricing": "free",
@@ -2427,7 +2427,7 @@
             {
               "name": "BlueCoat WebPulse",
               "type": "url",
-              "url": "https://sitereview.bluecoat.com/sitereview.jsp",
+              "url": "https://sitereview.bluecoat.com/#/",
               "description": "Web reputation filtering service rating URLs with 50+ language support. Processes 180+ million rating requests daily with Dynamic Link Analysis for attack injection detection.",
               "status": "live",
               "pricing": "free",
@@ -2527,7 +2527,7 @@
             {
               "name": "Webroot BrightCloud URL/IP Lookup",
               "type": "url",
-              "url": "https://www.brightcloud.com/tools/url-ip-lookup.php",
+              "url": "https://support.threatintel.opentext.com/tools/url-ip-lookup.php",
               "description": "Web classification and reputation tool providing URL/IP threat and content analysis. Uses machine learning reputation scoring across 82 content categories with IP risk tiering.",
               "status": "live",
               "pricing": "free",
@@ -3125,7 +3125,7 @@
             {
               "name": "Ewhois",
               "type": "url",
-              "url": "https://www.ewhois.com/",
+              "url": "https://ewhois.com/",
               "description": "Web WHOIS lookup utility for registration, registrar, and nameserver details.",
               "status": "live",
               "pricing": "free",
@@ -5019,7 +5019,7 @@
             {
               "name": "Onyphe",
               "type": "url",
-              "url": "https://www.onyphe.io/",
+              "url": "https://www.onyphe.com/",
               "description": "Cyber defense search engine with internet scanning, threat intelligence, and attack surface management.",
               "status": "live",
               "pricing": "freemium",
@@ -5277,7 +5277,7 @@
             {
               "name": "ExoneraTor",
               "type": "url",
-              "url": "https://exonerator.torproject.org/",
+              "url": "https://metrics.torproject.org/exonerator.html",
               "description": "Tool for checking if an IP address belonged to Tor at a specific date.",
               "status": "live",
               "pricing": "free",
@@ -5713,7 +5713,7 @@
             {
               "name": "IP Logger",
               "type": "url",
-              "url": "https://iplogger.com/",
+              "url": "https://iplogger.org/",
               "description": "IP logging and URL shortening service tracking visitor IP, location, and browser data.",
               "status": "live",
               "pricing": "free",
@@ -6817,7 +6817,7 @@
                 {
                   "name": "Facebook Live Map",
                   "type": "url",
-                  "url": "https://facebook.com/live"
+                  "url": "https://www.facebook.com/watch/live/"
                 },
                 {
                   "name": "LiveLeak (D)",
@@ -6856,9 +6856,9 @@
                   "url": "javascript:(function(){a=ytplayer.config.args.storyboard_spec;if(!a){alert(\"Sorry we cannot process this YouTube video. Could you please try another one\");exit();}b=a.split(\"|\");base=b[0].split(\"$\")[0]+\"2/M\";c=b[3].split(\"%23\");sigh=c[c.length-1];var imgs=\"\";t=ytplayer.config.args.length_seconds;n=Math.ceil(c[2]/(c[3]*c[4]));for(i=0;i<n;i++){imgs+=\"<PICTURE='\"+base+i+\".jpg%3Fsigh=\"+sigh+\"'><br/>\";}var title=ytplayer.config.args.title;msg=\"<body style='background-color:#444;color:#eee;margin:20px%20auto;width:90%;text-align:center'%3E%3Ch2%3ETITLE%3C/h2%3E%3Cdiv%3EIMAGES%3C/div%3E%3Cbr/%3E%3Cem%3E%3Ca%20href='http://labnol.org/?p=28217'%20style='text-decoration:none;color:#fff;font-style:bold'%3EPrinted%20using%20the%20YouTube%20bookmarklet.%3C/a%3E%3C/em%3E%3C/body%3E%22;msg=msg.replace(%22TITLE%22,title).replace(%22IMAGES%22,imgs).replace(/PICTURE/g,%22img%20src%22);var%20labnol=window.open();labnol.document.open();labnol.document.write(msg);labnol.document.close();})();"
                 },
                 {
-                  "name": "Frame by Frame for YouTube (T)",
+                  "name": "Frame by Frame (T)",
                   "type": "url",
-                  "url": "https://chrome.google.com/webstore/detail/frame-by-frame-for-youtub/elkadbdicdciddfkdpmaolomehalghio?hl=en-GB"
+                  "url": "https://chromewebstore.google.com/detail/frame-by-frame/cclnaabdfgnehogonpeddbgejclcjneh"
                 },
                 {
                   "name": "TubeChop",
@@ -6868,7 +6868,7 @@
                 {
                   "name": "YouTube Data Tools",
                   "type": "url",
-                  "url": "https://tools.digitalmethods.net/netvizz/youtube/"
+                  "url": "https://ytdt.digitalmethods.net/"
                 },
                 {
                   "name": "Hooktube",
@@ -7241,7 +7241,7 @@
             {
               "name": "Inflact Instagram Viewer (Anonymous)",
               "type": "url",
-              "url": "https://inflact.com/instagram-viewer/profile/",
+              "url": "https://inflact.com/instagram-profile-viewer/",
               "description": "Anonymous Instagram viewer for browsing public profiles, stories, and posts without authenticating to Instagram directly.",
               "status": "live",
               "pricing": "freemium",
@@ -8061,7 +8061,7 @@
             {
               "name": "Unfurl",
               "type": "url",
-              "url": "https://github.com/obsidianforensics/unfurl",
+              "url": "https://github.com/RyanDFIR/unfurl",
               "description": "Forensic parser that extracts and visualizes metadata components embedded in URLs.",
               "status": "live",
               "pricing": "free",
@@ -8405,7 +8405,7 @@
             {
               "name": "VK",
               "type": "url",
-              "url": "https://vk.com/",
+              "url": "https://vk.ru/",
               "description": "Largest Russian-language social network with features similar to Facebook. Supports user search and direct profile access.",
               "status": "live",
               "pricing": "free",
@@ -8465,7 +8465,7 @@
             {
               "name": "Share Secret Feedback (M)",
               "type": "url",
-              "url": "https://secreto.site/en/%3Cuser_id%3E",
+              "url": "https://secreto.site/",
               "description": "Anonymous feedback and messaging platform where users collect candid messages from friends and coworkers. Supports 30+ languages and integrates with WhatsApp, Instagram, Snapchat, and Twitter.",
               "status": "live",
               "pricing": "free",
@@ -9277,7 +9277,7 @@
             {
               "name": "Ancestry.com",
               "type": "url",
-              "url": "https://www.ancestry.com/search/",
+              "url": "https://www.ancestry.com/search",
               "description": "World's largest genealogy platform with over 40 billion historical records including census, immigration, military, and vital records across 80+ countries.",
               "status": "live",
               "pricing": "freemium",
@@ -9611,7 +9611,7 @@
         {
           "name": "Tantan (R)",
           "type": "url",
-          "url": "https://int.tantanapp.com",
+          "url": "https://thetantanapp.com",
           "description": "Swipe-based Asian-focused dating app with geolocation and algorithmic profile recommendations.",
           "status": "live",
           "pricing": "freemium",
@@ -9631,7 +9631,7 @@
         {
           "name": "AdultFriendFinder",
           "type": "url",
-          "url": "https://www.adultfriendfinder.com",
+          "url": "https://adultfriendfinder.com",
           "description": "Adult-oriented social and dating platform with searchable profiles and preference-driven discovery.",
           "status": "live",
           "pricing": "freemium",
@@ -9805,9 +9805,9 @@
               "deprecated": false
             },
             {
-              "name": "Numberway",
+              "name": "ThisNumber",
               "type": "url",
-              "url": "https://www.numberway.com/",
+              "url": "https://www.thisnumber.com/",
               "description": "Reverse phone lookup resource used to resolve ownership and location context from a phone number.",
               "status": "live",
               "pricing": "freemium",
@@ -9949,7 +9949,7 @@
         {
           "name": "Phone Validator",
           "type": "url",
-          "url": "https://www.phonevalidator.com/index.aspx",
+          "url": "https://www.phonevalidator.com/",
           "description": "Number-validation utility focused on format, line-type, and carrier checks.",
           "status": "live",
           "pricing": "free",
@@ -9969,7 +9969,7 @@
         {
           "name": "Phonerator",
           "type": "url",
-          "url": "https://www.martinvigo.com/phonerator/",
+          "url": "https://www.martinvigo.com/tools/phonerator/",
           "description": "Phone number generation and testing utility for telephony research workflows.",
           "status": "live",
           "pricing": "free",
@@ -10029,7 +10029,7 @@
         {
           "name": "Data24-7 (R)",
           "type": "url",
-          "url": "https://www.data24-7.com/signup.php",
+          "url": "https://www.data247.com/register/main",
           "description": "Commercial data enrichment provider supporting phone-based identity and risk intelligence lookups.",
           "status": "live",
           "pricing": "paid",
@@ -10385,7 +10385,7 @@
             {
               "name": "CrimeReports.com",
               "type": "url",
-              "url": "https://crimereports.com",
+              "url": "https://cityprotect.com/",
               "description": "Real-time crime reporting map aggregating incident data from law enforcement agencies. Interactive map with searchable crime statistics.",
               "status": "live",
               "pricing": "free",
@@ -10711,7 +10711,7 @@
             {
               "name": "Gov Data Canada",
               "type": "url",
-              "url": "https://open.canada.ca/data/en/dataset",
+              "url": "https://search.open.canada.ca/opendata/",
               "description": "Government of Canada Open Data Portal. Federal open data including demographics, business info, and statistics.",
               "status": "live",
               "pricing": "free",
@@ -11073,7 +11073,7 @@
             {
               "name": "US Federal Election Commission",
               "type": "url",
-              "url": "https://fec.gov/data",
+              "url": "https://www.fec.gov/",
               "description": "Official Federal Election Commission data portal. Searchable federal campaign finance disclosures and election data.",
               "status": "live",
               "pricing": "free",
@@ -11457,9 +11457,9 @@
           ]
         },
         {
-          "name": "Public Records?",
+          "name": "SeachSystems Public Records Directory",
           "type": "url",
-          "url": "https://publicrecords.searchsystems.net/"
+          "url": "https://www.searchsystems.net/"
         },
         {
           "name": "The World Bank Open Data Catalog",
@@ -11479,7 +11479,7 @@
         {
           "name": "Open-Data-Portal M\u00fcnchen (German)",
           "type": "url",
-          "url": "https://www.opengov-muenchen.de/"
+          "url": "https://opendata.muenchen.de/"
         },
         {
           "name": "Searchable FCC ID Database",
@@ -11513,7 +11513,7 @@
             {
               "name": "Ukraine PEP Register (D)",
               "type": "url",
-              "url": "https://pep.org.ua/en/",
+              "url": "https://pep.org.ua/",
               "description": "Formerly a database of Ukrainian politically exposed persons maintained by civil society. Now redirects to a static wartime advocacy page.",
               "status": "down",
               "pricing": "free",
@@ -11897,7 +11897,7 @@
             {
               "name": "Companies House",
               "type": "url",
-              "url": "https://beta.companieshouse.gov.uk/",
+              "url": "https://find-and-update.company-information.service.gov.uk/",
               "description": "Official UK government company registry for England, Wales, Scotland, and Northern Ireland. Provides free access to company filings, officers, and registration details.",
               "status": "live",
               "pricing": "free",
@@ -12593,7 +12593,7 @@
             {
               "name": "OpenSeaMap - The free nautical chart",
               "type": "url",
-              "url": "https://www.openseamap.org",
+              "url": "https://openseamap.org",
               "description": "Open nautical chart map built on collaborative maritime data for ports, aids to navigation, and coastal context.",
               "status": "live",
               "pricing": "free",
@@ -12831,7 +12831,7 @@
             {
               "name": "SunCalc",
               "type": "url",
-              "url": "https://suncalc.org/",
+              "url": "https://www.suncalc.org/",
               "opsec": "passive",
               "opsecNote": "Uses open-source mapping/geospatial data and does not directly interact with the target.",
               "localInstall": false,
@@ -13611,7 +13611,7 @@
         {
           "name": "NEXRAD Data Inventory Search",
           "type": "url",
-          "url": "https://www.ncdc.noaa.gov/nexradinv/",
+          "url": "https://www.ncei.noaa.gov/nexradinv/",
           "opsec": "passive",
           "opsecNote": "Uses open-source mapping/geospatial data and does not directly interact with the target.",
           "localInstall": false,
@@ -13621,7 +13621,7 @@
           "api": true,
           "invitationOnly": false,
           "deprecated": false,
-          "description": "NOAA/NCDC index for searching archived NEXRAD radar datasets.",
+          "description": "NOAA/NCEI index for searching archived NEXRAD radar datasets.",
           "status": "live",
           "pricing": "free",
           "bestFor": "Locating radar archives for weather-event correlation",
@@ -14021,7 +14021,7 @@
             {
               "name": "Mojeek",
               "type": "url",
-              "url": "https://mojeek.com/",
+              "url": "https://www.mojeek.com/",
               "status": "live",
               "pricing": "free/freemium",
               "description": "Independent UK-based search engine with its own crawler and index. Privacy-focused with no user tracking since 2006. Supports advanced search operators.",
@@ -14503,10 +14503,10 @@
               "deprecated": true
             },
             {
-              "name": "US Gov Publishing Office - FDsys",
+              "name": "US Gov Publishing Office - GovInfo (formerly FDsys)",
               "type": "url",
               "url": "https://www.gpo.gov/fdsys/",
-              "description": "Legacy US Government Publishing Office document system (FDsys) that has been superseded by GovInfo (govinfo.gov); the URL now redirects to the modernized GovInfo platform.",
+              "description": "US Government Publishing Office document system that superseded FDsys (govinfo.gov).",
               "status": "live",
               "pricing": "free",
               "bestFor": "US federal government publications, congressional records, and regulatory documents (use GovInfo instead)",
@@ -14706,7 +14706,7 @@
             {
               "name": "Google News Search",
               "type": "url",
-              "url": "https://news.google.com/news/advanced_news_search?"
+              "url": "https://news.google.com/"
             },
             {
               "name": "Flipboard",
@@ -14736,7 +14736,7 @@
             {
               "name": "NewsBrief",
               "type": "url",
-              "url": "https://emm.newsbrief.eu/NewsBrief/clusteredition/en/latest.html"
+              "url": "https://media-monitor.europa.eu/home"
             },
             {
               "name": "AllYouCanRead.com",
@@ -14823,7 +14823,7 @@
             {
               "name": "Google Custom Search Engine",
               "type": "url",
-              "url": "https://cse.google.com/cse/"
+              "url": "https://programmablesearchengine.google.com/about/"
             },
             {
               "name": "pagodo - Passive Google Dork (T)",
@@ -15562,7 +15562,7 @@
             {
               "name": "Wayback Machine Chrome Extension",
               "type": "url",
-              "url": "https://chrome.google.com/webstore/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak",
+              "url": "https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak",
               "description": "Browser extension that detects missing pages and loads historical versions from the Wayback Machine.",
               "status": "live",
               "pricing": "free",
@@ -15708,7 +15708,7 @@
             {
               "name": "Databases.Today",
               "type": "url",
-              "url": "https://databases.today/",
+              "url": "https://snusbase.ge/",
               "description": "Breach data discovery portal indexing exposed databases and leaked credential collections.",
               "status": "degraded",
               "pricing": "freemium",
@@ -15872,7 +15872,7 @@
             {
               "name": "Bing Translate",
               "type": "url",
-              "url": "https://translator.bing.com/",
+              "url": "https://www.bing.com/translator",
               "description": "Microsoft's neural translation service for text and web content across 100+ languages.",
               "status": "live",
               "pricing": "free",
@@ -16052,7 +16052,7 @@
             {
               "name": "Wiktionary",
               "type": "url",
-              "url": "https://en.wiktionary.org/",
+              "url": "https://en.wiktionary.org/wiki/Wiktionary:Main_Page",
               "description": "Collaborative multilingual dictionary and translation reference hosted by the Wikimedia ecosystem.",
               "status": "degraded",
               "pricing": "free",
@@ -16419,12 +16419,12 @@
                       "deprecated": false
                     },
                     {
-                      "name": "Riot.im - Communicate, your way (T)",
+                      "name": "Element (formerly Riot.im) (T)",
                       "type": "url",
-                      "url": "https://riot.im/",
+                      "url": "https://element.io/",
                       "status": "live",
                       "pricing": "free",
-                      "description": "Open-source Matrix client for decentralized messaging. Limited public data but useful for community monitoring.",
+                      "description": "Open-source Matrix client for decentralized messaging, formerly riot.im. Limited public data but useful for community monitoring.",
                       "bestFor": "Open community monitoring, channel discovery, user verification",
                       "input": "Usernames, community names, room IDs",
                       "output": "Community membership, user profiles, message history (if public), user activity",
@@ -16501,7 +16501,7 @@
                     {
                       "name": "Kik (T)",
                       "type": "url",
-                      "url": "https://www.kik.com/",
+                      "url": "https://kik.com/",
                       "status": "live",
                       "pricing": "free",
                       "description": "Messaging app with 300M+ registered users. Public username search and profile visibility.",
@@ -16521,7 +16521,7 @@
                     {
                       "name": "Yik Yak (T)",
                       "type": "url",
-                      "url": "https://www.yikyak.com/",
+                      "url": "https://yikyak.com/",
                       "status": "live",
                       "pricing": "free",
                       "description": "Anonymous location-based social network. Public posts visible by location, useful for community sentiment and event tracking.",
@@ -16541,7 +16541,7 @@
                     {
                       "name": "LINE (T)",
                       "type": "url",
-                      "url": "https://line.me/",
+                      "url": "https://www.line.me/",
                       "status": "live",
                       "pricing": "free",
                       "description": "Messaging app with 200M+ users, dominant in Asia. User search and public profile visibility.",
@@ -16973,7 +16973,7 @@
             {
               "name": "Tor Download (T)",
               "type": "url",
-              "url": "https://www.torproject.org/download/",
+              "url": "https://download.torproject.org/",
               "description": "Official Tor Project distribution page for Tor Browser and related anonymity tooling.",
               "status": "live",
               "pricing": "free",
@@ -17529,7 +17529,7 @@
             {
               "name": "SciCheck",
               "type": "url",
-              "url": "https://factcheck.org/scicheck/",
+              "url": "https://www.factcheck.org/scicheck/",
               "description": "FactCheck.org section dedicated to scientific and health misinformation analysis.",
               "status": "live",
               "pricing": "free",
@@ -17857,14 +17857,14 @@
           "type": "folder",
           "children": [
             {
-              "name": "Bitcoin Abuse Database",
+              "name": "Crypto Chain Abuse Database",
               "type": "url",
-              "url": "https://bitcoinabuse.com/",
-              "description": "Community-curated Bitcoin address abuse database tracking addresses associated with ransomware, fraud, scams, and illicit activities.",
+              "url": "https://chainabuse.com/reports",
+              "description": "Community-curated Bitcoin & other cryptocurrency address abuse database tracking addresses associated with ransomware, fraud, scams, and illicit activities.",
               "status": "live",
               "pricing": "free",
-              "bestFor": "Identifying Bitcoin addresses linked to scams and ransomware",
-              "input": "Bitcoin address to search against abuse reports",
+              "bestFor": "Identifying crypto addresses linked to scams and ransomware",
+              "input": "Crypto address/URL/IP/Email/phone/keyword to search against abuse reports",
               "output": "Abuse reports, report dates, reporter comments, associated crime type classifications",
               "opsec": "passive",
               "opsecNote": "Public abuse reports from community; service noted to have received 75% spam in past operations. Use with caution for investigative confidence.",
@@ -18223,7 +18223,7 @@
             {
               "name": "Monero Blocks",
               "type": "url",
-              "url": "https://localmonero.co/blocks/",
+              "url": "https://moneroblocks.info/",
               "description": "Monero blockchain explorer displaying blocks, transactions, and network statistics for the privacy-focused Monero cryptocurrency.",
               "status": "live",
               "pricing": "free",
@@ -18455,7 +18455,7 @@
         {
           "name": "Craigslist",
           "type": "url",
-          "url": "https://charlotte.craigslist.org/",
+          "url": "https://craigslist.org/",
           "description": "One of the largest free online classifieds platforms in the US, covering jobs, housing, for sale, services, and community posts organized by metropolitan area.",
           "status": "live",
           "pricing": "free",
@@ -18751,7 +18751,7 @@
             {
               "name": "Firebug (T)",
               "type": "url",
-              "url": "https://getfirebug.com/downloads/",
+              "url": "https://getfirebug.com/",
               "description": "Former Firefox debugging extension that has been retired, with core functionality absorbed into modern Firefox Developer Tools.",
               "status": "degraded",
               "pricing": "free",
@@ -19093,7 +19093,7 @@
             {
               "name": "Vector (T)",
               "type": "url",
-              "url": "https://github.com/thesaderror/vector",
+              "url": "https://github.com/theahmadov/vector",
               "description": "Python-based OSINT tool that gathers social media accounts, finds locations, contact information, and performs leak database searches with graph-based data visualization.",
               "status": "down",
               "pricing": "free",
@@ -19213,7 +19213,7 @@
             {
               "name": "Slash",
               "type": "url",
-              "url": "https://github.com/redc86/slash",
+              "url": "https://github.com/theahmadov/slash",
               "description": "Automated OSINT tool for username enumeration across 187+ social media platforms, forums, and pastebin searches with phone/email extraction.",
               "status": "live",
               "pricing": "free",
@@ -19351,9 +19351,9 @@
               "deprecated": true
             },
             {
-              "name": "Microsoft Flow",
+              "name": "Microsoft Power Automate",
               "type": "url",
-              "url": "https://flow.microsoft.com/en-us/",
+              "url": "https://make.powerautomate.com/",
               "description": "Microsoft cloud workflow automation platform enabling complex multi-step processes with 1000+ pre-built connectors for integrating OSINT workflows.",
               "status": "live",
               "pricing": "freemium",
@@ -20075,7 +20075,7 @@
             {
               "name": "DuckDuckGo AI Chat",
               "type": "url",
-              "url": "https://duckduckgo.com/aichat",
+              "url": "https://duck.ai/chat",
               "description": "Privacy-focused AI chat interface by DuckDuckGo that proxies conversations through multiple LLMs without tying them to user identity or storing them.",
               "status": "live",
               "pricing": "free",
@@ -20271,15 +20271,15 @@
               "deprecated": false
             },
             {
-              "name": "#totalhash",
+              "name": "Cymru Malware Hash Registry",
               "type": "url",
-              "url": "https://totalhash.cymru.com/",
+              "url": "https://hash.cymru.com/",
               "description": "Malware Hash Registry that searches against 30+ antivirus databases to validate malware hashes with detection percentage results. Updated daily.",
               "status": "live",
               "pricing": "free",
               "bestFor": "Hash validation against 30+ AV engines with detection percentages",
-              "input": "MD5 or SHA-1 hash",
-              "output": "Detection percentage, last seen timestamp, signature matches from AV databases",
+              "input": "MD5, SHA-1, or SHA-256 hash",
+              "output": "Antiviru Detection percentage & last seen timestamp",
               "opsec": "passive",
               "opsecNote": "No registration required; read-only hash lookups leave minimal traces",
               "localInstall": false,
@@ -20497,7 +20497,7 @@
             {
               "name": "OPSWAT Meta Defender",
               "type": "url",
-              "url": "https://metadefender.opswat.com/#!/",
+              "url": "https://metadefender.com/",
               "description": "Multi-engine malware scanning service using 20+ antivirus engines with advanced threat analysis, content disarm & reconstruction, and emulation-based detection for zero-day threats.",
               "status": "live",
               "pricing": "freemium",
@@ -20557,7 +20557,7 @@
             {
               "name": "MetaDefender",
               "type": "url",
-              "url": "https://metadefender.opswat.com/",
+              "url": "https://metadefender.com/",
               "description": "OPSWAT's cloud-based multi-engine malware scanning platform with advanced threat detection using 30+ antivirus engines, CDR technology, and behavioral analysis.",
               "status": "live",
               "pricing": "freemium",
@@ -20980,7 +20980,7 @@
             {
               "name": "Secunia",
               "type": "url",
-              "url": "https://secuniaresearch.flexerasoftware.com/community/research/"
+              "url": "https://www.flexera.com/products/security/software-vulnerability-advisories"
             },
             {
               "name": "Australian Cyber Security Centre",
@@ -21072,7 +21072,7 @@
             {
               "name": "Packet Storm",
               "type": "url",
-              "url": "https://packetstormsecurity.com/"
+              "url": "https://packetstorm.news"
             }
           ]
         },
@@ -21203,7 +21203,7 @@
             {
               "name": "ThreatIngestor (T)",
               "type": "url",
-              "url": "https://github.com/InQuest/ThreatIngestor",
+              "url": "https://github.com/pedramamini/ThreatIngestor",
               "description": "Modular IOC ingestion platform for automated threat indicator extraction from multiple sources.",
               "status": "live",
               "pricing": "free",
@@ -21229,7 +21229,7 @@
             {
               "name": "SecAI.ai",
               "type": "url",
-              "url": "https://secai.ai/research",
+              "url": "https://i.secai.ai/research",
               "description": "Security research platform providing threat intelligence, vulnerability analysis, and cybersecurity insights with focus on emerging threats.",
               "status": "live",
               "pricing": "free",
@@ -22094,15 +22094,15 @@
                   "deprecated": false
                 },
                 {
-                  "name": "Freenet Project (T)",
+                  "name": "Hyphanet (T)",
                   "type": "url",
-                  "url": "https://freenetproject.org/pages/download.html",
-                  "description": "Decentralized, censorship-resistant peer-to-peer network (rebranded Hyphanet) for anonymous file sharing and publishing without central servers.",
+                  "url": "https://www.hyphanet.org/pages/download.html",
+                  "description": "Decentralized, censorship-resistant peer-to-peer network (formerly Freenet) for anonymous file sharing and publishing without central servers.",
                   "status": "live",
                   "pricing": "free",
                   "bestFor": "Anonymous file sharing, censorship-resistant publishing, distributed data storage",
-                  "input": "Freenet/Hyphanet client installation",
-                  "output": "Access to Freenet network content and anonymous publishing capability",
+                  "input": "Hyphanet/Freenet client installation",
+                  "output": "Access to Hyphanet network content and anonymous publishing capability",
                   "opsec": "passive",
                   "opsecNote": "Fully decentralized with no central server; anonymization depends on network size and configuration.",
                   "localInstall": true,
@@ -22116,7 +22116,7 @@
                 {
                   "name": "I2P Anonymous Network (T)",
                   "type": "url",
-                  "url": "https://geti2p.net/en/",
+                  "url": "https://i2p.net/en/",
                   "description": "Garlic-routing overlay network designed for anonymous internal communications and services, with support for email, torrents, and web browsing.",
                   "status": "live",
                   "pricing": "free",
@@ -22254,7 +22254,7 @@
                 {
                   "name": "JonDonym",
                   "type": "url",
-                  "url": "https://ip-check.info/?lang=en",
+                  "url": "https://www.ip-check.info/",
                   "description": "Anonymization verification tool from the JonDonym project that checks IP, browser headers, cookies, and other identifiers for privacy leaks.",
                   "status": "live",
                   "pricing": "free",
@@ -22734,7 +22734,7 @@
             {
               "name": "Credit Freeze",
               "type": "url",
-              "url": "https://inteltechniques.com/blog/2018/09/28/complete-credit-freeze-tutorial-update/",
+              "url": "https://inteltechniques.com/freeze",
               "description": "Intel Techniques tutorial covering the complete process for freezing credit at all major and specialty bureaus to prevent identity theft and data broker access.",
               "status": "live",
               "pricing": "free",
@@ -22774,7 +22774,7 @@
             {
               "name": "Social Media Fingerprint",
               "type": "url",
-              "url": "https://robinlinus.github.io/socialmedia-leak/",
+              "url": "https://robinlinus.com/socialmedia-leak/",
               "description": "Browser-based tool that detects which social media platforms you are currently logged into by exploiting cross-origin image loading timing differences.",
               "status": "live",
               "pricing": "free",
@@ -22794,7 +22794,7 @@
             {
               "name": "Privacy Tools",
               "type": "url",
-              "url": "https://www.privacytools.io/",
+              "url": "https://privacytools.io/",
               "description": "Privacy-focused tool recommendation site covering encrypted messaging, VPNs, browsers, operating systems, and email providers; now largely redirects to Privacy Guides.",
               "status": "live",
               "pricing": "free",
@@ -22812,10 +22812,10 @@
               "deprecated": false
             },
             {
-              "name": "Panopticlick",
+              "name": "Cover Your Tracks (formerly Panopticlick)",
               "type": "url",
-              "url": "https://panopticlick.eff.org/",
-              "description": "EFF browser fingerprinting test (now Cover Your Tracks at coveryourtracks.eff.org) that measures how uniquely identifiable your browser is across the web.",
+              "url": "https://coveryourtracks.eff.org/",
+              "description": "EFF browser fingerprinting test that measures how uniquely identifiable your browser is across the web.",
               "status": "live",
               "pricing": "free",
               "bestFor": "Measuring browser fingerprint uniqueness, testing tracker blocking effectiveness",
@@ -23012,7 +23012,7 @@
             {
               "name": "Burp Suite (T)",
               "type": "url",
-              "url": "https://portswigger.net/burp/download.html",
+              "url": "https://portswigger.net/burp",
               "description": "Integrated web application security testing platform with proxy, scanner, and manual testing tools for vulnerability assessment.",
               "status": "live",
               "pricing": "freemium",
