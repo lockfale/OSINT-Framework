@@ -5341,6 +5341,26 @@
               "deprecated": false
             },
             {
+              "name": "IPWHOIS.net Blacklist",
+              "type": "url",
+              "url": "https://ipwhois.net/blacklist",
+              "description": "Community IP blacklist built from Fail2Ban reports, honeypots and public feeds, with a confidence score per IP, a free API and a Fail2Ban integration.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Check IP blacklist status",
+              "input": "IP address",
+              "output": "Blacklist status, threat type, confidence score",
+              "opsec": "passive",
+              "opsecNote": "Passive lookup of community blocklist.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "DShield API",
               "type": "url",
               "url": "https://isc.sans.edu/api/",
