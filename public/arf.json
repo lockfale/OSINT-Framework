@@ -12811,7 +12811,7 @@
             {
               "name": "SunCalc",
               "type": "url",
-              "url": "https://.suncalc.net/",
+              "url": "https://suncalc.net/",
               "opsec": "passive",
               "opsecNote": "Uses open-source mapping/geospatial data and does not directly interact with the target.",
               "localInstall": false,
@@ -16419,12 +16419,12 @@
                       "deprecated": false
                     },
                     {
-                      "name": "Element (T)",
+                      "name": "Element (formerly Riot.im) (T)",
                       "type": "url",
                       "url": "https://element.io/",
                       "status": "live",
                       "pricing": "free",
-                      "description": "Open-source Matrix client for decentralized messaging. Limited public data but useful for community monitoring.",
+                      "description": "Open-source Matrix client for decentralized messaging, formerly riot.im. Limited public data but useful for community monitoring.",
                       "bestFor": "Open community monitoring, channel discovery, user verification",
                       "input": "Usernames, community names, room IDs",
                       "output": "Community membership, user profiles, message history (if public), user activity",
@@ -17569,7 +17569,7 @@
             {
               "name": "Stop Fake Tools",
               "type": "url",
-              "url": "http://www.stopfake.org/en/main",
+              "url": "http://www.stopfake.org/",
               "description": "Ukrainian anti-disinformation initiative publishing fact-checks, analysis, and media literacy resources.",
               "status": "live",
               "pricing": "free",
@@ -18751,7 +18751,7 @@
             {
               "name": "Firebug (T)",
               "type": "url",
-              "url": "https://getfirebug.com/index.html/",
+              "url": "https://getfirebug.com/",
               "description": "Former Firefox debugging extension that has been retired, with core functionality absorbed into modern Firefox Developer Tools.",
               "status": "degraded",
               "pricing": "free",
@@ -19353,7 +19353,7 @@
             {
               "name": "Microsoft Power Automate",
               "type": "url",
-              "url": "https://make.powerautomate.com/en-us/",
+              "url": "https://make.powerautomate.com/",
               "description": "Microsoft cloud workflow automation platform enabling complex multi-step processes with 1000+ pre-built connectors for integrating OSINT workflows.",
               "status": "live",
               "pricing": "freemium",
@@ -22254,7 +22254,7 @@
                 {
                   "name": "JonDonym",
                   "type": "url",
-                  "url": "https://www.ip-check.info/?lang=en",
+                  "url": "https://www.ip-check.info/",
                   "description": "Anonymization verification tool from the JonDonym project that checks IP, browser headers, cookies, and other identifiers for privacy leaks.",
                   "status": "live",
                   "pricing": "free",
@@ -22812,7 +22812,7 @@
               "deprecated": false
             },
             {
-              "name": "Cover Your Tracks",
+              "name": "Cover Your Tracks (formerly Panopticlick)",
               "type": "url",
               "url": "https://coveryourtracks.eff.org/",
               "description": "EFF browser fingerprinting test that measures how uniquely identifiable your browser is across the web.",
