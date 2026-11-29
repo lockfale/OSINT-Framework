@@ -7241,7 +7241,7 @@
             {
               "name": "Inflact Instagram Viewer (Anonymous)",
               "type": "url",
-              "url": "https://inflact.com/instagram-profile-viewer/"
+              "url": "https://inflact.com/instagram-profile-viewer/",
               "description": "Anonymous Instagram viewer for browsing public profiles, stories, and posts without authenticating to Instagram directly.",
               "status": "live",
               "pricing": "freemium",
@@ -20980,7 +20980,7 @@
             {
               "name": "Secunia",
               "type": "url",
-              "url": "https://www.flexera.com/products/security/software-vulnerability-advisories",
+              "url": "https://www.flexera.com/products/security/software-vulnerability-advisories"
             },
             {
               "name": "Australian Cyber Security Centre",
