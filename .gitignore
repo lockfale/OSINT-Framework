@@ -8,6 +8,12 @@ agents/
 public/js/vendor
 node_modules
 bower_components
+public/js/capacitor.js
+.gradle/
+android/.gradle/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+android/local.properties
 
 # generated artifacts #
 ######################

@@ -1,4 +1,26 @@
-# OSINT Framework
+# Freedom — OSINT Resource Index
+
+Freedom is a mobile-first, searchable field guide to open-source intelligence resources. It keeps the original structured `public/arf.json` catalog and adds an accessible responsive interface, anonymous community ratings and issue reports, offline PWA support, an Android 10+ Capacitor wrapper, and Vercel API routes backed by Neon.
+
+The catalog is informational: Freedom does not run searches or collect information about people. Review each resource's privacy practices and follow applicable law.
+
+## Run locally
+
+Install the dependencies and start the development server with `npm install` and `npm run dev`. The optional ratings, click counts, and issue reports use the connected Neon database via `DATABASE_URL`; the Vercel project supplies this integration variable at runtime.
+
+## Deploy on Vercel
+
+The repository is configured as a static Vercel project (`public/` output) with serverless community API routes in `api/`. Connect the Neon integration to the Vercel project so `DATABASE_URL` is available in Preview and Production. The database tables for ratings, reports, click aggregates, and anonymous request limits are provisioned for this app.
+
+## Android 10+
+
+The Capacitor project is under `android/` and targets Android API 29 or newer. Run `npm run android:sync`, then build a debug APK with Android Studio or the Gradle wrapper. A GitHub Actions workflow also builds and uploads an installable debug APK artifact for the `v0/*` branches.
+
+The APK bundles the resource catalog and works offline. To enable community ratings and reports in the native build, open **About → Community connection** in the app and enter the HTTPS URL of the deployed Freedom site. The setting is stored only on that device.
+
+## Project lineage
+
+Freedom is based on the open-source OSINT Framework. The original catalog and project were created by Justin Nordine; the MIT license and original attribution are preserved.
 
 http://osintframework.com
 

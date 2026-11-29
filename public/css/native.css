@@ -1,0 +1,8 @@
+.native-api-config { margin-top: 28px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-raised); }
+.native-api-config h3 { margin: 0 0 8px; }
+.native-api-config > p:first-of-type { margin: 0 0 13px; color: var(--muted); font-size: 11px; line-height: 1.65; }
+.native-api-config label { display: block; margin-bottom: 6px; color: var(--ink-soft); font-size: 10px; font-weight: 650; }
+.native-api-config input { width: 100%; min-height: 40px; padding: 0 11px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--bg); color: var(--ink); font-size: 11px; }
+.native-api-save { min-height: 36px; margin-top: 9px; padding: 0 12px; border: 1px solid var(--lime); border-radius: 8px; background: var(--lime); color: #10170b; font-size: 10px; font-weight: 750; cursor: pointer; }
+.native-api-feedback { min-height: 18px; margin: 9px 0 0; color: var(--mint); font-size: 10px; }
+.native-api-feedback.is-error { color: var(--rose); }

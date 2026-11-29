@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Freedom</string>
+    <string name="title_activity_main">Freedom</string>
+    <string name="package_name">com.kimokiki333.freedom</string>
+    <string name="custom_url_scheme">com.kimokiki333.freedom</string>
+</resources>

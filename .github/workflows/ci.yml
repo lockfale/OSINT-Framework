@@ -18,14 +18,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Validate arf.json is well-formed
-        run: python3 -m json.tool public/arf.json > /dev/null
+      - name: Validate project JSON files
+        run: |
+          python3 -m json.tool public/arf.json > /dev/null
+          python3 -m json.tool public/manifest.webmanifest > /dev/null
+          python3 -m json.tool public/runtime-config.json > /dev/null
+          python3 -m json.tool capacitor.config.json > /dev/null
+          python3 -m json.tool vercel.json > /dev/null
 
   smoke-test:
     name: Smoke Test
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
 
       - name: Check index.html local asset references exist
         run: |
@@ -39,9 +52,25 @@ jobs:
             fi
           }
           check_asset "css/arf.css"
-          check_asset "js/d3.min.js"
+          check_asset "css/panel.css"
+          check_asset "css/native.css"
           check_asset "js/arf.js"
+          check_asset "js/capacitor.js"
           check_asset "arf.json"
+          check_asset "manifest.webmanifest"
+          check_asset "runtime-config.json"
+          check_asset "icons/freedom-mark.svg"
+          check_asset "icons/freedom-mark-192.png"
+          check_asset "icons/freedom-mark-512.png"
+          node --check public/js/arf.js
+          node --check dev-server.cjs
+          node --check scripts/copy-capacitor-runtime.cjs
+          node --check scripts/build-icons.cjs
+          node --check lib/db.cjs
+          node --check api/tool-stats.js
+          node --check api/track.js
+          node --check api/vote.js
+          node --check api/report.js
 
   link-check:
     name: Link Check

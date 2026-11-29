@@ -1,0 +1,12 @@
+{
+  "appId": "com.kimokiki333.freedom",
+  "appName": "Freedom",
+  "webDir": "public",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
