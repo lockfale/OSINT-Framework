@@ -19090,6 +19090,26 @@
           "name": "OSINT Automation",
           "type": "folder",
           "children": [
+                        {
+              "name": "Stalker Search (T)",
+              "type": "url",
+              "url": "https://github.com/Venky7514/Stalker-Search",
+              "description": "Local zero telemetry OSINT and personal digital footprint scanner in Rust with a Firefox/LibreWolf companion extension that correlates up to 10 pages of Google dorks with 18 public datasets (GitHub commits, public Google calendars, academic records, Reddit, Gravatar, OpenPGP) to uncover exposed phone numbers, emails, and documents.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Digital footprint auditing and correlating name, email, and phone exposures across deep search results and public datasets",
+              "input": "Full name, email address, phone number, or context keywords",
+              "output": "Risk-scored and confidence-scored report of exposed documents, emails, phone numbers, public calendars, profiles, and removal links",
+              "opsec": "passive",
+              "opsecNote": "Runs locally on 127.0.0.1 with zero telemetry and automatic browser history cleanup; outbound search queries still traverse the user network unless paired with a VPN.",
+              "localInstall": true,
+              "googleDork": true,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            },
             {
               "name": "Vector (T)",
               "type": "url",
