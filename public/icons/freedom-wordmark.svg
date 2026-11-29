@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 52" role="img" aria-labelledby="title">
+  <title id="title">Freedom</title>
+  <rect x="1" y="1" width="50" height="50" rx="14" fill="#b8f36b"/>
+  <path d="M15 12h24v7H22v6h14v7H22v10h-7V12z" fill="#10170b"/>
+  <text x="65" y="37" fill="#f1f4ed" font-family="system-ui, sans-serif" font-size="32" font-weight="700" letter-spacing="-2">Freedom</text>
+  <circle cx="211" cy="35" r="3" fill="#b8f36b"/>
+</svg>

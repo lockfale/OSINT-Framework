@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "Freedom — OSINT Resource Index",
+  "short_name": "Freedom",
+  "description": "A curated, searchable field guide to open-source intelligence resources.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0d1110",
+  "theme_color": "#0d1110",
+  "categories": ["education", "reference", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/freedom-mark-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/freedom-mark-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/freedom-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

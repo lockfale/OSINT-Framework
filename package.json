@@ -1,27 +1,38 @@
 {
-  "name": "arf",
-  "version": "1.0.0",
-  "description": "Advanced Reconnaissance Framework",
+  "name": "freedom-osint",
+  "version": "2.0.0",
+  "description": "Freedom — a mobile-first OSINT resource index",
   "main": "public/index.html",
   "scripts": {
-    "postinstall": "copyfiles -f ./node_modules/d3/dist/d3.min.js ./public/js/",
-    "start": "cd ./public; python3 -m http.server 8000",
+    "postinstall": "node scripts/copy-capacitor-runtime.cjs",
+    "dev": "node --env-file-if-exists=.env.development.local dev-server.cjs",
+    "start": "node --env-file-if-exists=.env.development.local dev-server.cjs",
     "deploy": "wrangler deploy",
-    "preview": "wrangler dev"
+    "preview": "wrangler dev",
+    "assets:icons": "node scripts/build-icons.cjs",
+    "android:sync": "npm run assets:icons && cap sync android",
+    "android:open": "cap open android"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lockfale/OSINT-Framework.git"
+    "url": "git+https://github.com/kimokiki333-code/OSINT-Framework.git"
   },
   "author": "Justin Nordine (s0lray)",
-  "license": "",
+  "license": "MIT",
   "bugs": {
-    "url": "https://github.com/lockfale/OSINT-Framework/issues"
+    "url": "https://github.com/kimokiki333-code/OSINT-Framework/issues"
   },
-  "homepage": "https://github.com/lockfale/OSINT-Framework#readme",
+  "homepage": "https://github.com/kimokiki333-code/OSINT-Framework#readme",
+  "dependencies": {
+    "@capacitor/core": "^8.6.3",
+    "drizzle-orm": "^0.45.4",
+    "pg": "^8.23.1"
+  },
   "devDependencies": {
-    "copyfiles": "^1.0.0",
-    "d3": "^7.9.0",
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/cli": "^8.6.3",
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/pg": "^8.23.1",
     "wrangler": "^4.149.0"
   }
 }

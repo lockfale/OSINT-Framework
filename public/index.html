@@ -1,177 +1,182 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
   <head>
-    <meta charset="UTF-8">
-
-    <!-- Viewport Settings -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
-    <link type="text/css" rel="stylesheet" href="css/arf.css"/>
-    <link type="text/css" rel="stylesheet" href="css/panel.css"/>
-    <script type="text/javascript" src="js/d3.min.js"></script>
-    <title>OSINT Framework</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0d1110">
+    <meta name="description" content="Freedom is a curated field guide to open-source intelligence resources. Browse 1,100+ tools by category, cost, and collection method.">
+    <meta name="color-scheme" content="dark light">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta property="og:title" content="Freedom — OSINT Resource Index">
+    <meta property="og:description" content="A calmer, clearer field guide to open-source intelligence resources.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="icons/freedom-mark.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icons/freedom-mark-192.png">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="css/arf.css">
+    <link rel="stylesheet" href="css/panel.css">
+    <link rel="stylesheet" href="css/native.css">
+    <title>Freedom — OSINT Resource Index</title>
   </head>
-  <noscript>
-    <p>Sorry, Your browser does not support JavaScript! Activate JavaScript on your browser or look for a compatible
-      browser to use the site.</p>
-  </noscript>
   <body>
-    <!-- Apply light-mode class immediately if stored preference is light -->
-    <script>
-      (function() {
-        if (localStorage.getItem("theme") === "light") {
-          document.body.classList.add("light-mode");
-        }
-      })();
-    </script>
-    <div id="body">
-      <div id="header">
-        <span id="header-title">OSINT Framework</span>
-        <div id="header-actions">
-          <button id="header-notes-btn" onclick="toggleNotesPanel()">Notes</button>
-          <button id="header-theme-toggle" onclick="goDark()">Light Mode</button>
+    <a class="skip-link" href="#directory">Skip to resource directory</a>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Freedom home">
+        <img class="brand-mark" src="icons/freedom-mark.svg" alt="" width="38" height="38">
+        <span class="brand-name">Freedom<span class="brand-period">.</span></span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-descriptor">OPEN SOURCE INTELLIGENCE</span>
+      </a>
+      <nav class="header-nav" aria-label="Main navigation">
+        <a class="header-link" href="#directory">Directory</a>
+        <a class="header-link source-link" href="https://github.com/kimokiki333-code/OSINT-Framework" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+        <button class="icon-button" id="notes-open" type="button" aria-label="About Freedom" title="About Freedom">
+          <span aria-hidden="true">i</span>
+        </button>
+        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+          <span class="theme-glyph" aria-hidden="true">◐</span>
+        </button>
+        <button class="install-button" id="install-button" type="button" hidden>Install app</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> THE OPEN WEB, BETTER MAPPED</p>
+          <h1 id="hero-title">Find the signal.<br><span>Follow it responsibly.</span></h1>
+          <p class="hero-description">A field guide to open-source intelligence resources. Explore the landscape, understand the trade-offs, and choose your next tool with care.</p>
         </div>
-      </div>
-      <div id="search-container">
-        <input type="text" id="search-input" placeholder="Search tools..." autocomplete="off" aria-label="Search OSINT tools">
-        <div id="search-results" role="listbox" aria-label="Search results"></div>
-      </div>
-    </div>
-
-    <!-- Tool details panel -->
-    <div id="panel-overlay"></div>
-    <div id="tool-panel" role="complementary" aria-label="Tool details">
-      <div id="panel-header">
-        <div id="panel-header-text">
-          <span id="panel-title"></span>
-          <div id="panel-breadcrumb" class="empty"></div>
+        <div class="hero-stat" aria-label="Resource count">
+          <span class="hero-stat-value" id="hero-tool-count">—</span>
+          <span class="hero-stat-label">curated resources</span>
+          <span class="hero-stat-footnote">Across the open web</span>
         </div>
-        <button id="panel-close" aria-label="Close panel">&#x2715;</button>
-      </div>
-      <div id="panel-body">
-        <div id="panel-cta-section" class="empty">
-          <a id="panel-open-tool" href="#" target="_blank" rel="noopener noreferrer">Open Tool &rarr;</a>
+        <div class="search-wrap" role="search">
+          <label class="sr-only" for="search-input">Search tools and categories</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" placeholder="Search tools, topics, or a use case…" autocomplete="off" spellcheck="false" aria-describedby="search-hint">
+          <kbd class="search-shortcut" aria-hidden="true">/</kbd>
+          <span id="search-hint" class="sr-only">Search across tool names, descriptions, and categories.</span>
+          <button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden>×</button>
         </div>
-
-        <hr class="panel-divider">
-
-        <div id="panel-badges" class="empty"></div>
-
-        <div id="panel-description-section" class="empty">
-          <span class="panel-section-label">Description</span>
-          <span id="panel-description"></span>
+        <div class="search-suggestions" aria-label="Popular categories">
+          <span class="suggestion-label">START WITH</span>
+          <button class="suggestion-chip" type="button" data-category-shortcut="Username">Usernames</button>
+          <button class="suggestion-chip" type="button" data-category-shortcut="Domain Name">Domains</button>
+          <button class="suggestion-chip" type="button" data-category-shortcut="Images / Videos / Docs">Images</button>
+          <button class="suggestion-chip" type="button" data-category-shortcut="Geolocation Tools / Maps">Geolocation</button>
         </div>
+      </section>
 
-        <div id="panel-usage-section" class="empty">
-          <span class="panel-section-label">Usage Context</span>
-          <span id="panel-usage"></span>
-        </div>
+      <section class="directory-shell" id="directory" aria-labelledby="directory-title">
+        <aside class="category-rail" aria-label="Browse by category">
+          <div class="rail-heading">
+            <span class="rail-label">EXPLORE</span>
+            <span class="rail-count" id="category-count">—</span>
+          </div>
+          <nav id="category-nav" class="category-nav" aria-label="Resource categories"></nav>
+          <div class="rail-note">
+            <span class="rail-note-mark" aria-hidden="true">F</span>
+            <p>Knowledge is powerful.<br><strong>Use it with care.</strong></p>
+          </div>
+        </aside>
 
-        <div id="panel-io-section" class="empty">
-          <span class="panel-section-label">Input &rarr; Output</span>
-          <span id="panel-io"></span>
-        </div>
-
-        <hr class="panel-divider">
-
-        <div id="panel-opsec-section" class="empty">
-          <span class="panel-section-label">OPSEC Notes</span>
-          <span id="panel-opsec"></span>
-        </div>
-
-        <div id="panel-rating-section" class="empty">
-          <span class="panel-section-label">Community Rating</span>
-          <div id="panel-rating-row">
-            <div id="star-rating">
-              <button class="star-zero-btn" data-value="0" aria-label="Rate 0 stars" title="0 stars">0</button>
-              <span class="star-pos" data-star="1">
-                <span class="star-icon">&#9733;</span>
-                <button class="star-click star-left" data-value="0.5" aria-label="Rate 0.5 stars"></button>
-                <button class="star-click star-right" data-value="1" aria-label="Rate 1 star"></button>
-              </span>
-              <span class="star-pos" data-star="2">
-                <span class="star-icon">&#9733;</span>
-                <button class="star-click star-left" data-value="1.5" aria-label="Rate 1.5 stars"></button>
-                <button class="star-click star-right" data-value="2" aria-label="Rate 2 stars"></button>
-              </span>
-              <span class="star-pos" data-star="3">
-                <span class="star-icon">&#9733;</span>
-                <button class="star-click star-left" data-value="2.5" aria-label="Rate 2.5 stars"></button>
-                <button class="star-click star-right" data-value="3" aria-label="Rate 3 stars"></button>
-              </span>
-              <span class="star-pos" data-star="4">
-                <span class="star-icon">&#9733;</span>
-                <button class="star-click star-left" data-value="3.5" aria-label="Rate 3.5 stars"></button>
-                <button class="star-click star-right" data-value="4" aria-label="Rate 4 stars"></button>
-              </span>
-              <span class="star-pos" data-star="5">
-                <span class="star-icon">&#9733;</span>
-                <button class="star-click star-left" data-value="4.5" aria-label="Rate 4.5 stars"></button>
-                <button class="star-click star-right" data-value="5" aria-label="Rate 5 stars"></button>
-              </span>
+        <div class="directory-content">
+          <div class="mobile-category-wrap">
+            <nav id="mobile-category-nav" class="mobile-category-nav" aria-label="Resource categories"></nav>
+          </div>
+          <div class="directory-heading">
+            <div>
+              <p class="section-kicker">RESOURCE DIRECTORY</p>
+              <h2 id="directory-title">Explore the index</h2>
+              <p id="results-summary" class="results-summary" aria-live="polite">Loading the resource library…</p>
             </div>
-            <span id="rating-avg">&#8230;</span>
+            <label class="sort-wrap" for="sort-select">
+              <span class="sr-only">Sort resources</span>
+              <select id="sort-select" aria-label="Sort resources">
+                <option value="relevance">Relevance</option>
+                <option value="name">Name A–Z</option>
+              </select>
+            </label>
+          </div>
+          <div class="filter-row" id="filter-row" aria-label="Filter resources">
+            <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">All resources</button>
+            <button class="filter-chip" type="button" data-filter="free" aria-pressed="false">Free</button>
+            <button class="filter-chip" type="button" data-filter="passive" aria-pressed="false">Passive collection</button>
+            <button class="filter-chip" type="button" data-filter="local" aria-pressed="false">Local install</button>
+          </div>
+          <div id="resource-grid" class="resource-grid" aria-busy="true"></div>
+          <div class="empty-state" id="empty-state" hidden>
+            <span class="empty-mark" aria-hidden="true">∅</span>
+            <h3>No matches yet</h3>
+            <p>Try another search or clear a filter to see more of the index.</p>
+            <button class="text-button" id="reset-search" type="button">Reset search and filters</button>
+          </div>
+          <div class="load-more-wrap" id="load-more-wrap" hidden>
+            <button class="load-more-button" id="load-more" type="button">Show more resources <span aria-hidden="true">↓</span></button>
+          </div>
+          <div class="directory-disclaimer">
+            <span class="disclaimer-symbol" aria-hidden="true">i</span>
+            <p>Freedom is a directory, not an investigation service. Tools open on their own sites and may have different privacy practices. Always follow the law and respect people&apos;s privacy.</p>
           </div>
         </div>
+      </section>
+    </main>
 
+    <footer class="site-footer">
+      <a class="footer-brand" href="#top">Freedom<span>.</span></a>
+      <p>An independent index of open-source research resources.</p>
+      <div class="footer-links">
+        <a href="https://github.com/kimokiki333-code/OSINT-Framework" target="_blank" rel="noopener noreferrer">Contribute <span aria-hidden="true">↗</span></a>
+        <button type="button" id="footer-about">About this index</button>
       </div>
-      <div id="panel-footer">
-        <div id="panel-report-section">
-          <span class="panel-section-label">Report an Issue</span>
-          <div id="panel-report-buttons">
-            <button class="report-btn" data-type="dead_link">Dead link</button>
-            <button class="report-btn" data-type="paywalled">Paywalled</button>
-            <button class="report-btn" data-type="incorrect_info">Incorrect info</button>
-          </div>
-          <div id="panel-report-feedback" class="panel-report-feedback hidden"></div>
-        </div>
+      <span class="footer-version">BUILT FOR THE OPEN WEB</span>
+    </footer>
+
+    <div class="panel-backdrop" id="panel-backdrop" hidden></div>
+    <aside class="tool-panel" id="tool-panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" aria-hidden="true" inert>
+      <div class="panel-topline">
+        <span class="panel-index"><span class="eyebrow-dot" aria-hidden="true"></span> RESOURCE DETAILS</span>
+        <button class="panel-close" id="panel-close" type="button" aria-label="Close resource details">×</button>
       </div>
-    </div>
+      <div class="panel-content" id="panel-content"></div>
+    </aside>
 
-    <script src="js/arf.js"></script>
-
-    <div class="legend"><p>
-    <span class="badge badge-T">T</span> - Indicates a link to a tool that must be installed and run locally<br>
-    <span class="badge badge-D">D</span> - Google Dork, for more information: <a href="https://en.wikipedia.org/wiki/Google_hacking">Google Hacking</a><br>
-    <span class="badge badge-R">R</span> - Requires registration<br>
-    <span class="badge badge-M">M</span> - Indicates a URL that contains the search term and the URL itself must be edited manually<br>
-    </p>
-    <script>
-      (function() {
-        var isLight = localStorage.getItem("theme") === "light";
-        var btn = document.getElementById("header-theme-toggle");
-        if (btn) btn.textContent = isLight ? "Dark Mode" : "Light Mode";
-      })();
-    </script>
-    </div>
-
-    <div id="notes-content">
-      <h3>Notes</h3>
-      OSINT framework focused on gathering information from free tools or resources.  The intention is to help people find free OSINT resources.  Some of the sites included might require registration or offer more data for $$$, but you should be able to get at least a portion of the available information for no cost.<br>
-
-      <p>I originally created this framework with an information security point of view.  Since then, the response from other fields and disciplines has been incredible.  I would love to be able to include any other OSINT resources, especially from fields outside of infosec.  Please let me know about anything that might be missing!</p>
-
-      <h3>For Update Notifications</h3>
-      Follow me on Twitter: <a href="https://twitter.com/jnordine">@jnordine</a><br>
-      Watch or star the project on Github: <a href="https://github.com/lockfale/osint-framework">https://github.com/lockfale/osint-framework</a>
-
-      <h3>Suggestions, Comments, Feedback</h3>
-      Feedback or new tool suggestions are extremely welcome!  Please feel free to reach out on Twitter or submit an issue on Github.
-    </div>
-
-    <!-- Mobile notes button (visible only on mobile) -->
-    <button id="mobile-notes-btn" onclick="toggleNotesPanel()">Notes</button>
-
-    <!-- Mobile notes overlay panel -->
-    <div id="notes-overlay"></div>
-    <div id="notes-panel">
-      <div id="notes-panel-header">
-        <span id="notes-panel-title">Notes</span>
-        <button id="notes-panel-close" onclick="toggleNotesPanel()" aria-label="Close notes">&#x2715;</button>
+    <div class="panel-backdrop notes-backdrop" id="notes-backdrop" hidden></div>
+    <aside class="notes-panel" id="notes-panel" role="dialog" aria-modal="true" aria-labelledby="notes-title" aria-hidden="true" inert>
+      <div class="panel-topline">
+        <span class="panel-index"><span class="eyebrow-dot" aria-hidden="true"></span> THE FREEDOM INDEX</span>
+        <button class="panel-close" id="notes-close" type="button" aria-label="Close about panel">×</button>
       </div>
-      <div id="notes-panel-body"></div>
-    </div>
+      <div class="notes-content">
+        <p class="section-kicker">ABOUT THIS PROJECT</p>
+        <h2 id="notes-title">Open knowledge.<br><span>Responsible use.</span></h2>
+        <p>Freedom is a curated guide to publicly available research tools and references. It helps you discover resources; it does not run searches, access accounts, or collect information about anyone.</p>
+        <div class="notes-callout"><strong>A note on privacy</strong><p>Opening a resource takes you to its own website. Review its policies before use, and make sure your research is lawful, proportionate, and respectful.</p></div>
+        <h3>Resource markers</h3>
+        <ul class="marker-list">
+          <li><span class="marker marker-local">T</span><span>Requires local installation</span></li>
+          <li><span class="marker marker-dork">D</span><span>Google search operator</span></li>
+          <li><span class="marker marker-registration">R</span><span>Registration may be required</span></li>
+          <li><span class="marker marker-edit">M</span><span>URL may need manual editing</span></li>
+        </ul>
+        <a class="notes-github" href="https://github.com/kimokiki333-code/OSINT-Framework" target="_blank" rel="noopener noreferrer">View source and contribute <span aria-hidden="true">↗</span></a>
+        <section class="native-api-config" id="native-api-config" hidden aria-labelledby="native-api-title">
+          <h3 id="native-api-title">Community connection</h3>
+          <p>Connect this offline-ready Android app to your deployed Freedom site to use community ratings and reports.</p>
+          <label for="native-api-url">Deployed Freedom URL</label>
+          <input id="native-api-url" type="url" inputmode="url" autocomplete="url" placeholder="https://your-project.vercel.app">
+          <button class="native-api-save" id="native-api-save" type="button">Save connection</button>
+          <p class="native-api-feedback" id="native-api-feedback" role="status" aria-live="polite"></p>
+        </section>
+      </div>
+    </aside>
 
+    <noscript><div class="noscript-message">Freedom needs JavaScript to load its searchable resource index. Enable JavaScript and reload this page.</div></noscript>
+    <script src="js/capacitor.js" defer></script>
+    <script src="js/arf.js" defer></script>
   </body>
-
 </html>
