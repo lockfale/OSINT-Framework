@@ -1388,6 +1388,26 @@
               "api": true,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "NameOcean Whois",
+              "type": "url",
+              "url": "https://nameocean.net/whois/",
+              "description": "Free WHOIS and RDAP lookup for any TLD: RDAP where the registry has it, port 43 WHOIS otherwise, shown in one format.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Registration data for domains under any TLD, including ccTLDs without RDAP",
+              "input": "Domain name",
+              "output": "Registrar, creation and expiry dates, status codes, nameservers, raw WHOIS/RDAP record",
+              "opsec": "passive",
+              "opsecNote": "Queries the registry's RDAP or WHOIS server, not the target domain.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
