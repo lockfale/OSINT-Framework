@@ -7991,6 +7991,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "LinkedIn Boolean Search Builder",
+              "type": "url",
+              "url": "https://linktrackapp.com/linkedin-boolean-search",
+              "description": "Free web tool that builds LinkedIn Boolean search strings and Google X-ray (site:linkedin.com/in) queries from job titles, required and optional skills, and excluded terms.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Writing LinkedIn people searches and Google X-ray queries without syntax errors",
+              "input": "Job titles, required skills, optional skills, terms to exclude",
+              "output": "A LinkedIn Boolean string or a Google X-ray query to copy",
+              "opsec": "passive",
+              "opsecNote": "The string is built in the browser and the tool sends no requests to LinkedIn; the user runs the search on LinkedIn or Google.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
