@@ -162,6 +162,7 @@ function update(source) {
         return d.data.free ? getCSSVar("--color-text-primary") : getCSSVar("--color-text-secondary");
       })
       .style("fill-opacity", 1e-6)
+      .style("text-decoration", function(d) { return d.data.status === "down" ? "line-through" : "none"}) 
       .each(function(d) {
         var parsed = parseName(d.data.name);
         var el = d3.select(this);
