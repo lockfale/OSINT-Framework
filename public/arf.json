@@ -20159,6 +20159,26 @@
               "deprecated": false
             },
             {
+              "name": "JournalInt (R)",
+              "type": "url",
+              "url": "https://www.journalint.com/en",
+              "description": "Extracts the relations between people and organisations from your documents, each with its verbatim quote, and turns them into a reviewable relationship graph. Free beta by invitation.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Relationship mapping and link analysis from documents, with a citable quote behind every link",
+              "input": "Documents and web page URLs, in Spanish or English",
+              "output": "Entities, typed relations with their verbatim quotes, and a relationship graph built from what the user reviews and confirms",
+              "opsec": "passive",
+              "opsecNote": "Works only on the documents and URLs you add; nothing contacts the people or organisations named. Text is processed by cloud AI providers, so the beta accepts only published or public material.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": true,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": true,
+              "deprecated": false
+            },
+            {
               "name": "OSINT Analyser",
               "type": "url",
               "url": "https://github.com/joestanding/osint-analyser",
