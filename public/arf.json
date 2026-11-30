@@ -1774,6 +1774,16 @@
               "api": true,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "Open Domain Check (R)",
+              "type": "url",
+              "url": "https://www.opendomaincheck.com/",
+              "description": "External attack surface analysis of a domain: subdomains, email authentication, web configuration and exposed services, with evidence per finding.",
+              "status": "live",
+              "pricing": "free",
+              "opsec": "passive",
+              "registration": true
             }
           ]
         },
