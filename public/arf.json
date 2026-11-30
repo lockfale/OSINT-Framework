@@ -17977,6 +17977,26 @@
               "deprecated": false
             },
             {
+              "name": "ExchangeTrace",
+              "type": "url",
+              "url": "https://exchangetrace.com/",
+              "description": "Free check for Ethereum and Tron: paste a transaction hash and it follows the money up to 6 hops (USDT, USDC, ETH, TRX) and reports whether it reached a labeled exchange wallet, and where the trace stopped. Open-source engine (MIT).",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Finding out whether a scam payment reached an exchange, and which one",
+              "input": "Ethereum or Tron transaction hash",
+              "output": "Path of transfers, exchange reached (if any), where and why the trace stopped",
+              "opsec": "passive",
+              "opsecNote": "Reads public blockchain data from the browser via Blockscout and TronGrid. No registration; the transaction hash is not stored server-side.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "Iris",
               "type": "url",
               "url": "https://iriscan.app/",
