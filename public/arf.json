@@ -13781,7 +13781,7 @@
           "api": false,
           "invitationOnly": false,
           "deprecated": false,
-          "description": "Free, open-source browser viewer for dated satellite and aerial imagery: Esri Wayback releases, Google Earth Timelapse and national archives on a timeline, compared side by side or with a swipe, over 3D terrain.",
+          "description": "Free, open-source browser viewer for dated satellite and aerial imagery: Esri Wayback releases, Google Earth Timelapse and national archives on a timeline, Bring-Your-Own-Data and api-keys, compared side by side or overlaid with comparison blending modes/color matching.",
           "status": "live",
           "pricing": "free",
           "bestFor": "Comparing dated satellite and aerial imagery of one place to see when something changed",
