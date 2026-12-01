@@ -13767,6 +13767,26 @@
           "bestFor": "Finding open and commercial satellite scenes from one interface",
           "input": "AOI, date range, and scene filters",
           "output": "Scene search results with preview and ordering options"
+        },
+        {
+          "name": "Terrain Viewer",
+          "type": "url",
+          "url": "https://historical-satellite.iconem.com/",
+          "opsec": "passive",
+          "opsecNote": "Uses open-source mapping/geospatial data and does not directly interact with the target.",
+          "localInstall": false,
+          "googleDork": false,
+          "registration": false,
+          "editUrl": false,
+          "api": false,
+          "invitationOnly": false,
+          "deprecated": false,
+          "description": "Free, open-source browser viewer for dated satellite and aerial imagery: Esri Wayback releases, Google Earth Timelapse and national archives on a timeline, compared side by side or with a swipe, over 3D terrain.",
+          "status": "live",
+          "pricing": "free",
+          "bestFor": "Comparing dated satellite and aerial imagery of one place to see when something changed",
+          "input": "Location and imagery dates",
+          "output": "Side-by-side or swipe comparison of dated imagery, shareable as a URL"
         }
       ]
     },
