@@ -4089,6 +4089,26 @@
               "deprecated": false
             },
             {
+              "name": "Grayhatwarfare Bucket Search (T)",
+              "type": "url",
+              "url": "https://buckets.grayhatwarfare.com/",
+              "description": "Searchable index of files in cloud storage buckets across AWS, Azure, DigitalOcean, Google Cloud, and Alibaba Cloud by keywords, file names, and file extensions.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Rapid discovery of cloud storage exposure across major providers",
+              "input": "Keywords (RegEx enabled), file names, and file extensions",
+              "output": "Potentially exposed cloud storage resources by URL",
+              "opsec": "passive",
+              "opsecNote": "Passive scanning; no direct contact with target, however accessing indexed files may generate visible requests.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "Subfinder (T)",
               "type": "url",
               "url": "https://github.com/projectdiscovery/subfinder",
