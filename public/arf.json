@@ -12073,6 +12073,26 @@
               "api": true,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "Sirenic",
+              "type": "url",
+              "url": "https://api.sirenic.eu/en",
+              "description": "Company data API read from the official French and European registers (INSEE Sirene, INPI RNE, BODACC, VIES, official sanctions lists). Free company search by name or SIREN on the home page, without an account; full profiles, officers, filed accounts and sanctions screening through the API with a free key (150 calls a month) or x402 pay per call.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "French and European company identity, officers, filed accounts and sanctions checks from official registers",
+              "input": "Company name, SIREN or SIRET, EU VAT number, or national company number",
+              "output": "Company identity and status, officers, establishments, filed annual accounts, sanctions matches, VAT (VIES) status",
+              "opsec": "passive",
+              "opsecNote": "Queries go through Sirenic servers, which read the official registers; the company is never contacted. API calls are tied to your key or, with x402, to your paying wallet address.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
