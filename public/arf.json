@@ -1403,7 +1403,7 @@
               "opsecNote": "Queries a stored WHOIS archive; does not contact the target domain.",
               "localInstall": false,
               "googleDork": false,
-              "registration": false,
+              "registration": true,
               "editUrl": false,
               "api": true,
               "invitationOnly": false,
