@@ -3538,7 +3538,15 @@
               "bestFor": "Checking where a short or suspicious link really goes",
               "input": "URL",
               "output": "Final destination and a safety verdict",
-              "registration": false
+              "opsec": "passive",
+              "opsecNote": "The link is sent to Peekray's server, which follows the redirects, so your browser doesn't open it.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
