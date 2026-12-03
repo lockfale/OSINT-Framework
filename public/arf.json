@@ -20027,6 +20027,26 @@
               "deprecated": false
             },
             {
+              "name": "WasItAIGenerated (R)",
+              "type": "url",
+              "url": "https://www.wasitaigenerated.com/",
+              "description": "Detects AI-generated images, video, voice and text, and checks C2PA Content Credentials. Sentence-level text scores and PDF reports; REST API and MCP server for bulk checks.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Triaging whether an image, clip, voice recording or text is likely AI-generated during media verification",
+              "input": "Text, image, video or audio file",
+              "output": "AI-generation probability, verdict band, C2PA provenance, per-sentence scores for text",
+              "opsec": "active",
+              "opsecNote": "Files are uploaded to WasItAIGenerated servers for analysis and deleted afterwards; do not upload material you cannot share with a third party.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": true,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "WasItAI",
               "type": "url",
               "url": "https://wasitai.com/",
