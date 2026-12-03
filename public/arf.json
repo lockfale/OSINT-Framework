@@ -866,6 +866,26 @@
               "deprecated": false
             },
             {
+              "name": "BounceNot Disposable Email Checker",
+              "type": "url",
+              "url": "https://bouncenot.com/disposable-email-checker",
+              "description": "Checks a domain against a disposable-email list and looks up its MX records.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Checking whether a public domain belongs to a temporary email provider.",
+              "input": "Domain or email address",
+              "output": "Disposable domain match, MX records, and free-email provider flag",
+              "opsec": "passive",
+              "opsecNote": "The input is sent to the website in a URL query parameter. Submit only the domain to avoid disclosing a full address.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "Disposable Emails Registry",
               "type": "url",
               "url": "https://disposable-emails.github.io/",
