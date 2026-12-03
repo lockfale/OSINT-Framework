@@ -5117,6 +5117,26 @@
               "deprecated": false
             },
             {
+              "name": "IPCheckHQ ASN Lookup",
+              "type": "url",
+              "url": "https://ipcheckhq.com/asn-lookup",
+              "description": "Look up the ASN attributed to a public IP address, or the organization, prefixes and address space associated with an AS number. Also available as a free JSON API without a key.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "IP-to-ASN and AS-number lookup",
+              "input": "Public IP address or AS number",
+              "output": "ASN, organization, prefix counts and sample prefixes",
+              "opsec": "passive",
+              "opsecNote": "The queried IP or AS number is sent to the service. Data is a database attribution (DB-IP), not a live BGP view.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "Hacker Target - Reverse DNS",
               "type": "url",
               "url": "https://hackertarget.com/reverse-dns-lookup/",
