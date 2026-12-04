@@ -14767,6 +14767,26 @@
               "name": "NewsBot",
               "type": "url",
               "url": "https://getnewsbot.com/"
+            },
+            {
+              "name": "KioskNews",
+              "type": "url",
+              "url": "https://kiosknews.app/",
+              "description": "Free international newsstand: headlines from about 250 newspapers in 41 countries, browsable by country and publisher, each linked to the original article. Stories group one event across the countries that cover it. Interface in 17 languages.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Scanning how newspapers in different countries cover the same event",
+              "input": "Country, publisher or topic (browse); keyword (search)",
+              "output": "Headlines with publisher, country and link to the original article",
+              "opsec": "passive",
+              "opsecNote": "No account; the site does not require registration. Opening an original article visits the publisher's site.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
