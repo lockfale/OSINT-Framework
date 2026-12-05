@@ -12631,6 +12631,26 @@
               "deprecated": false
             },
             {
+              "name": "Gangway AIS",
+              "type": "url",
+              "url": "https://gangwayais.com/",
+              "description": "Live vessel chart with a page for each port listing the vessels expected, the vessels at anchor by name and the median wait at anchor.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Checking which vessels are waiting off a port and a vessel's recent port calls",
+              "input": "Port name or LOCODE, vessel name, IMO or MMSI",
+              "output": "Vessels expected, in port and at anchor, waiting times, vessel particulars and port calls",
+              "opsec": "passive",
+              "opsecNote": "Public pages built from received AIS reports; no account needed to view the chart, port or vessel pages.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "Global Fishing Watch",
               "type": "url",
               "url": "https://globalfishingwatch.org",
