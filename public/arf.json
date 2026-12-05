@@ -3421,6 +3421,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "SpecStream Open Web Authority 100K",
+              "type": "url",
+              "url": "https://github.com/Specstreamai/open-web-authority",
+              "description": "Open list of the 100,000 most linked commercial domains, ranked by the outbound link graph of a 223.9M domain web index, with authority score, global rank, server platform and country. CSV and Parquet under CC BY 4.0.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Ranking or filtering a set of domains by link authority without querying them one by one",
+              "input": "None (downloadable dataset)",
+              "output": "Domain, authority rank and score, server platform, country",
+              "opsec": "passive",
+              "opsecNote": "A static file download; the listed domains are never contacted.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
