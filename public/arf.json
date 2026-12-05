@@ -952,6 +952,26 @@
               "deprecated": false
             },
             {
+              "name": "Dark Radar",
+              "type": "url",
+              "url": "https://investigation.darkradar.com/investigate",
+              "description": "Infostealer intelligence search that checks whether an email address, domain or username appears in infostealer logs, with a free masked summary and a free HTTP API.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Infostealer exposure check for an email, domain or username",
+              "input": "Email address, domain or username",
+              "output": "Found or not, last seen month, malware family; for domains, counts of compromised employees and users",
+              "opsec": "passive",
+              "opsecNote": "Queries an infostealer log database; the target is not contacted.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "DeHashed (R)",
               "type": "url",
               "url": "https://dehashed.com/",
