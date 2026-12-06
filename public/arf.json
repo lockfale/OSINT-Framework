@@ -22664,6 +22664,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "Donut Browser (T)",
+              "type": "url",
+              "url": "https://donutbrowser.com/",
+              "description": "Open-source (AGPL-3.0) anti-detect browser for macOS, Windows and Linux. Each profile has its own fingerprint, cookies and proxy or VPN, so personas do not share a browser identity. Profiles stay on the local disk, with no account and no telemetry. The Wayfern engine is a proprietary Chromium fork.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Keeping sock puppet accounts in separate browser profiles with different fingerprints and IP addresses",
+              "input": "Profile settings (fingerprint, proxy or VPN)",
+              "output": "Isolated browser sessions, each with its own fingerprint, cookies and network route",
+              "opsec": "passive",
+              "opsecNote": "Runs locally. Give each profile a proxy or VPN whose location matches its timezone and language; Donut checks this before each launch.",
+              "localInstall": true,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
