@@ -7145,6 +7145,26 @@
                   "deprecated": false
                 }
               ]
+            },
+            {
+              "name": "Facebook Without Account",
+              "type": "url",
+              "url": "https://facebookwithoutaccount.com/",
+              "description": "Free anonymous Facebook viewer for browsing public profiles, posts, photos, and reels, with video download support and no login required.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Anonymous browsing of public Facebook profiles, posts, photos, and reels without an account",
+              "input": "Facebook username, profile URL, or post/reel URL",
+              "output": "Public profile details, posts, photos, reels, and downloadable video links",
+              "opsec": "passive",
+              "opsecNote": "Uses a third-party web viewer without authenticating to Facebook; avoid querying sensitive targets outside approved workflows.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
