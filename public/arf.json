@@ -19777,6 +19777,26 @@
           "deprecated": false
         },
         {
+          "name": "Kineviz (R)",
+          "type": "url",
+          "url": "https://kineviz.com/investigations",
+          "description": "Browser-based graph analysis for investigations. Load your own records and follow the links between people, companies, places and events on a visual canvas, with timeline and map views. Kineviz Agent answers plain-language questions about the graph, and each finding links to the records it rests on. Free plan for non-production use; paid plans add usage.",
+          "status": "live",
+          "pricing": "freemium",
+          "bestFor": "Joining records from several sources into one case graph you can explore and hand over",
+          "input": "Records you supply, such as names, email addresses, phone numbers, company registry extracts and property records",
+          "output": "Interactive link graph, timeline and map views, and a case report",
+          "opsec": "passive",
+          "opsecNote": "Does not query or contact targets; it works only on data you load. The free and Pro plans run in Kineviz's cloud, and Kineviz Agent uses a cloud AI model, so follow your organization's rules for case data. Enterprise can run on your own servers, including air-gapped networks.",
+          "localInstall": false,
+          "googleDork": false,
+          "registration": true,
+          "editUrl": false,
+          "api": false,
+          "invitationOnly": false,
+          "deprecated": false
+        },
+        {
           "name": "Overview",
           "type": "url",
           "url": "https://www.overviewdocs.com/",
