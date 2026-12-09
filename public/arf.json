@@ -667,6 +667,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "EmailLookup",
+              "type": "url",
+              "url": "https://emaillookup.co/",
+              "description": "Free browser-based reverse email lookup and deliverability intelligence tool combining Gravatar/GitHub/Duolingo OSINT signals, zero-send SMTP handshake verification, RDAP domain age, disposable domain detection, and MX/SPF/DMARC DNS inspection.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Reverse email OSINT, public profile correlation, and zero-send email verification",
+              "input": "Email address",
+              "output": "Public profile signals, RDAP domain age, SMTP reachability, MX/SPF/DMARC records",
+              "opsec": "passive",
+              "opsecNote": "Queries public OSINT/DNS/RDAP records and runs zero-send SMTP handshakes without sending email to the target.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
