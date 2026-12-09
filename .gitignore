@@ -29,3 +29,8 @@ Thumbs.db
 !.dev.vars.example
 .env*
 !.env.example
+
+# python caches #
+######################
+__pycache__/
+*.pyc

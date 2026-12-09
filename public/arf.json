@@ -8347,7 +8347,7 @@
               "type": "url",
               "url": "https://blackplanet.com/",
               "description": "Former social network for Asian communities, now redirects to BlackPlanet. Archived historical data may still be searchable.",
-              "status": "defunct",
+              "status": "deprecated",
               "pricing": "free",
               "bestFor": "Searching archived Asian Avenue profile data",
               "input": "Username or profile search",

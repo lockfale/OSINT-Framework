@@ -870,7 +870,9 @@ function goDark() {
     btn.textContent = isLight ? "Dark Mode" : "Light Mode";
   }
   // Re-render to pick up new CSS variable values for D3 inline styles.
-  update(root);
+  // The data may still be loading when the toggle is clicked early, so
+  // only re-render once the tree exists (same guard as closePanel).
+  if (root) update(root);
 }
 
 // Notes panel toggle

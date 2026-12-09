@@ -61,6 +61,10 @@ def remove_nodes(tree, dead_urls: set) -> tuple:
         if cleaned is not None:
             new_children.append(cleaned)
 
+    # Prune folders left with no children so the tree has no empty categories
+    if not new_children and tree.get("type") == "folder":
+        return None, removed
+
     tree = dict(tree)
     tree["children"] = new_children
     return tree, removed
