@@ -39,9 +39,16 @@ class LinkResult:
 
     @property
     def is_dead(self):
-        if self.error and "404" not in str(self.error):
-            return True
-        return self.status is not None and self.status >= 400
+        # Trust the HTTP status when we have one. 401/403/429 usually mean a
+        # bot block or auth wall rather than a dead link (same set recheck.mjs
+        # treats as "blocked"; see remove_dead_links.py for the same rule).
+        if self.status is not None:
+            if self.status in (401, 403, 429):
+                return False
+            return self.status >= 400
+        # No status at all means the request failed before an HTTP response
+        # (DNS failure, connection refused, timeout, TLS error).
+        return self.error is not None
 
     @property
     def is_redirect(self):

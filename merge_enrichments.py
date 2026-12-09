@@ -30,9 +30,11 @@ def main():
     # Merge enrichment data into arf.json
     merge_enrichment_into_node(arf_data, enrichments)
 
-    # Write the updated arf.json
+    # Write the updated arf.json (trailing newline matches the checked-in
+    # file so rerunning the merge does not produce a noisy one-line diff)
     with open("public/arf.json", "w") as f:
         json.dump(arf_data, f, indent=2)
+        f.write("\n")
 
     print(f"Successfully merged enrichment data for {len(enrichments)} tools")
     print("Updated public/arf.json")
