@@ -17977,6 +17977,26 @@
               "deprecated": false
             },
             {
+              "name": "Fenrir",
+              "type": "url",
+              "url": "https://www.usefenrir.com",
+              "description": "Free browser-based crypto transaction tracer for Ethereum, L2s, Bitcoin, Solana and TRON. Maps where funds came from and went, flags OFAC-sanctioned addresses and known mixers, and exports PDF reports or evidence bundles.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Following stolen or scam funds across wallets to an exchange",
+              "input": "Wallet address or transaction hash",
+              "output": "Fund-flow graph, sanctions and mixer flags, PDF report, evidence bundle (CSV, chart, PDF, SHA-256 manifest)",
+              "opsec": "passive",
+              "opsecNote": "Reads public blockchain data via public block explorers directly from the browser. No account needed; work stays in the browser unless you sign in to sync.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "Iris",
               "type": "url",
               "url": "https://iriscan.app/",
