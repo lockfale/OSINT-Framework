@@ -8791,6 +8791,26 @@
               "deprecated": false
             },
             {
+              "name": "TeleAdda",
+              "type": "url",
+              "url": "https://www.teleadda.com/search",
+              "description": "Search engine and directory of 325K+ public Telegram channels, groups and bots with subscriber, growth and engagement statistics.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Finding public Telegram channels, groups and bots by keyword, category, country or language",
+              "input": "Keywords plus optional category, country and language filters",
+              "output": "Matching channels, groups and bots with subscribers, growth, post reach and ERR",
+              "opsec": "passive",
+              "opsecNote": "Searches TeleAdda's own index; no contact with the target channels or their admins.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "Telegago (T)",
               "type": "url",
               "url": "https://tools.osintnewsletter.com/osint-tools/telegago-telegram",
