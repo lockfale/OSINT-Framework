@@ -2060,6 +2060,26 @@
               "api": true,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "WebIntel",
+              "type": "url",
+              "url": "https://webintel.site/",
+              "description": "Search an index of publicly observed analytics, advertising, and publisher identifiers. Look up a domain to see its observed tags, or reverse-search an identifier to find other domains where it was observed.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Finding investigative leads by pivoting between domains that share tracking or publisher identifiers.",
+              "input": "Domain name or a supported identifier such as a Google Tag Manager container ID, GA4 measurement ID, Meta Pixel ID, TikTok Pixel ID or Google publisher ID",
+              "output": "Observed identifiers or matching domains, first- and last-observed months, and an interactive relationship graph",
+              "opsec": "passive",
+              "opsecNote": "Lookups query WebIntel's existing index and do not trigger a live scan of the target. Search terms are sent to WebIntel.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
