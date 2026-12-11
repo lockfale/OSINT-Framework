@@ -20007,6 +20007,26 @@
               "deprecated": false
             },
             {
+              "name": "Real from AI",
+              "type": "url",
+              "url": "https://realfromai.com/",
+              "description": "Free checker that says whether a picture, a screenshot of a post, a piece of writing or a voice clip looks AI-made (likely, unclear or unlikely) and lists the clues used. Reads Content Credentials (C2PA). Publishes its own test results, including false alarms.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "A first check on a suspicious image, post screenshot, text or voice message before deeper verification",
+              "input": "Image file, screenshot, text, audio file",
+              "output": "Likely AI / unclear / unlikely, with the clues used and any Content Credentials found",
+              "opsec": "active",
+              "opsecNote": "Files are uploaded to the site's server and deleted after the check unless you choose to share a result. A result is a clue, not proof.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "TrueMedia",
               "type": "url",
               "url": "https://www.truemedia.org/",
