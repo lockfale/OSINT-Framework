@@ -1388,6 +1388,26 @@
               "api": true,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "500Toolbox DNS Lookup",
+              "type": "url",
+              "url": "https://www.500toolbox.com/tools/web/dns-lookup",
+              "description": "Free public DNS record lookup for A, AAAA, CNAME, MX, TXT, NS, SOA, PTR, SRV and CAA records with values and TTL.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Checking public DNS records during domain, website and email troubleshooting",
+              "input": "Domain or hostname",
+              "output": "DNS record values, priorities and TTL",
+              "opsec": "passive",
+              "opsecNote": "Queries public DNS records through the 500Toolbox server; no account is required.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
