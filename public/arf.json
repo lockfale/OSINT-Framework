@@ -19907,6 +19907,26 @@
               "deprecated": false
             },
             {
+              "name": "DropSlop",
+              "type": "url",
+              "url": "https://dropslop.ai/?utm_source=osintframework-com&utm_medium=listing&utm_campaign=blitz&utm_content=ds-2908",
+              "description": "AI-writing checker that marks the sentences and phrases in a text that read as AI-written, and can audit a whole website page by page. A mark is a signal, not a verdict on a person.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Checking whether a document, post or website reads as AI-written during source and content verification",
+              "input": "Text or a website URL",
+              "output": "Marked passages and stock phrases that read as AI-written",
+              "opsec": "active",
+              "opsecNote": "Submitted text and URLs are processed on DropSlop's servers; avoid pasting sensitive material.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "GPTZero",
               "type": "url",
               "url": "https://gptzero.me/",
