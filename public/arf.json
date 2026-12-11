@@ -13329,6 +13329,26 @@
           "output": "Time-series aerial imagery and map overlays"
         },
         {
+          "name": "Historic Aerial View",
+          "type": "url",
+          "url": "https://historicaerialview.com/",
+          "opsec": "passive",
+          "opsecNote": "Browser-based viewer of public archive imagery; does not interact with a target.",
+          "localInstall": false,
+          "googleDork": false,
+          "registration": false,
+          "editUrl": false,
+          "api": false,
+          "invitationOnly": false,
+          "deprecated": false,
+          "description": "Free viewer that compares historic aerial photos and old satellite imagery by year (1924-2026).",
+          "status": "live",
+          "pricing": "freemium",
+          "bestFor": "Comparing how a place changed over decades",
+          "input": "Address or location, and year",
+          "output": "Swipe or side-by-side comparison of dated imagery"
+        },
+        {
           "name": "Google Maps Update Alerts",
           "type": "url",
           "url": "https://followyourworld.appspot.com/",
