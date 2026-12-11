@@ -12073,7 +12073,27 @@
               "api": true,
               "invitationOnly": false,
               "deprecated": false
-            }
+            },
+            {
+              "name": "Dato Capital",
+              "type": "url",
+              "url": "https://en.datocapital.com/",
+              "description": "Company and director search from the official registers of 38 jurisdictions (51 million companies), with offshore registers such as the BVI, Cayman, Bermuda, Gibraltar and Panama.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Offshore and Latin-American company and director records",
+              "input": "Company name, company number or person name",
+              "output": "Company details, status, directors and officers, list of filings where the register publishes them",
+              "opsec": "passive",
+              "opsecNote": "Queries go through Dato Capital servers; data comes from official registers.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            }                        
           ]
         },
         {
