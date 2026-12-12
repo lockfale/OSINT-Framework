@@ -3673,6 +3673,26 @@
               "api": true,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "Scoutlio (R)",
+              "type": "url",
+              "url": "https://scoutlio.com/",
+              "description": "Web page change monitor: checks chosen pages on a schedule and sends the added and removed text, prices or a short summary by email, Telegram, Slack or webhook.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Getting alerted when a public page, notice or statement changes, with every version kept",
+              "input": "URL, optional page part and check interval",
+              "output": "Change alerts with text diffs and version history",
+              "opsec": "active",
+              "opsecNote": "Scoutlio's servers fetch the page on each check with an honest user agent; the target site sees Scoutlio, not you.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": true,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
@@ -15678,6 +15698,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": true
+            },
+            {
+              "name": "What Changed? (Scoutlio)",
+              "type": "url",
+              "url": "https://scoutlio.com/en/tools/what-changed",
+              "description": "Compares a page as it is now with its closest Wayback Machine copy from a week, a month, six months or a year ago and shows the added and removed lines.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Seeing what a page silently changed since an archived date",
+              "input": "URL and period",
+              "output": "Line-by-line text diff against the archived copy",
+              "opsec": "active",
+              "opsecNote": "Scoutlio's server loads the live page once; results are not stored.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
