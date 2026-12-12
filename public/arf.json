@@ -12073,6 +12073,25 @@
               "api": true,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "Baltic Firms",
+              "type": "url",
+              "url": "https://www.balticfirms.eu/en",
+              "description": "Company search for Lithuania, Latvia and Estonia built from the official business registers: status, codes, VAT, address, financial statements and taxes, with a source link on each figure.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Checking a Lithuanian, Latvian or Estonian company in English",
+              "input": "Company name, registration code or VAT number",
+              "output": "Company profile, financial statements, tax data, register events",
+              "opsec": "passive",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
