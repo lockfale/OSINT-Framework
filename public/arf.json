@@ -19475,6 +19475,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": true
+            },
+            {
+              "name": "VINEYARD",
+              "type": "url",
+              "url": "https://vineyard.run",
+              "description": "CTI and OSINT investigation workbench for mapping entities and relationships on an interactive graph, running client-side enrichment plugins with extensible entity schemas, and pivoting with reusable investigation playbooks and a BYOK AI agent.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Graph-based CTI/OSINT link analysis with client-side enrichment plugins and AI-assisted pivoting",
+              "input": "IP address, domain, URL, email, handle, crypto address, hash, CVE, or bulk IOCs",
+              "output": "Interactive entity-relationship graph, reviewable enrichments with evidence grades, JSON/Markdown exports",
+              "opsec": "passive",
+              "opsecNote": "Enrichment plugins run client-side in a browser/desktop sandbox and AI calls go directly to your provider. The web app requires a free account; the desktop app also runs locally without an account. Some optional plugins contact targets directly.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
