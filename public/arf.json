@@ -7779,6 +7779,26 @@
                   "deprecated": false
                 },
                 {
+                  "name": "Deleted Tweets Finder",
+                  "type": "url",
+                  "url": "https://deletedtweetsfinder.com/",
+                  "description": "Searches public Wayback Machine captures across twitter.com, x.com, and mobile.twitter.com for any public X/Twitter handle or status link, verifies live vs. deleted status on X, decodes 64-bit Snowflake UTC timestamps, and recovers archived post text.",
+                  "status": "live",
+                  "pricing": "freemium",
+                  "bestFor": "Identifying deleted X/Twitter posts by @username or URL with live availability checks and archived text recovery",
+                  "input": "Public X/Twitter @username, profile URL, or single tweet link/ID",
+                  "output": "Archive count, yearly timeline, live vs. deleted status checks, decoded Snowflake UTC timestamps, and recovered snapshot text",
+                  "opsec": "passive",
+                  "opsecNote": "Reads public web archive captures and X's public embed endpoint without X login or notifying the target account.",
+                  "localInstall": false,
+                  "googleDork": false,
+                  "registration": false,
+                  "editUrl": false,
+                  "api": false,
+                  "invitationOnly": false,
+                  "deprecated": false
+                },
+                {
                   "name": "Spoonbill",
                   "type": "url",
                   "url": "https://spoonbill.io/",
