@@ -4703,6 +4703,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "WhatIsMyIPer",
+              "type": "url",
+              "url": "https://whatismyiper.com/ip-lookup",
+              "description": "IP lookup with country, city, ASN and organisation, plus Tor exit, iCloud Private Relay and VPN/datacenter list checks. Each answer names its data source.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Checking who runs an IP and whether it is a Tor, VPN or relay address",
+              "input": "IPv4 or IPv6 address",
+              "output": "Location, ASN, organisation, Tor/VPN/Private Relay list matches",
+              "opsec": "passive",
+              "opsecNote": "Reads published databases and lists; the target is not contacted. The site sees the addresses you look up.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
