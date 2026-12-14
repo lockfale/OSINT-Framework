@@ -18155,6 +18155,26 @@
               "deprecated": false
             },
             {
+              "name": "Iris",
+              "type": "url",
+              "url": "https://iriscan.app/",
+              "description": "Follows funds from a wallet or transaction through mixers, CoinJoins, instant swaps and bridges to the wallet or service holding them today, with a confidence score for each match, and says whether the funds can still be frozen.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Following stolen or laundered funds to the other side of a mixer, privacy pool or instant swap",
+              "input": "Wallet address or transaction hash",
+              "output": "Likely wallets on the other side with confidence scores, shareable board of the trail, case report, drafted freeze request",
+              "opsec": "passive",
+              "opsecNote": "Reads public blockchain data only. Free plan with 10 analyses and 2 traces, no card and no account to start. Results are leads, not proof. API and MCP server from the Pro plan.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "MetaSleuth",
               "type": "url",
               "url": "https://metasleuth.io/",
