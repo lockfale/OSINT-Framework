@@ -10747,6 +10747,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "The Octopus Files Open Records",
+              "type": "url",
+              "url": "https://mcp.theoctopusfiles.com/preview",
+              "description": "Free keyword search over the OCR text of declassified government releases (FBI Jimmy Hoffa file, Canada Project Second Storey UFO files, Black Dahlia case files, Pentagon PURSUE UAP releases, Presidential Library UAP records), with the source PDF and page for every hit. Also available as a no-auth MCP server at https://mcp.theoctopusfiles.com/mcp.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Finding names, places or phrases inside declassified government PDF releases and citing the exact page",
+              "input": "Keywords, quoted phrases, boolean AND/OR/NOT",
+              "output": "Matching OCR passages with document ID, source PDF and page number",
+              "opsec": "passive",
+              "opsecNote": "Searches a hosted copy of already-public releases; no contact with any target.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
