@@ -18063,6 +18063,26 @@
               "deprecated": false
             },
             {
+              "name": "DexTrading",
+              "type": "url",
+              "url": "https://dextrading.com/tracked-wallets",
+              "description": "DEX wallet and coin lookups on Solana, Ethereum, BNB Chain, Base and Robinhood Chain: any wallet's swaps, tokens traded and open positions, who created a coin and its top traders, and alerts on a wallet's buys and sells.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Seeing what a DEX wallet buys and sells and who created a meme coin",
+              "input": "Wallet address or token contract address",
+              "output": "Wallet swaps, tokens traded, open positions and win rate; a coin's creator, top traders and copycat coins",
+              "opsec": "passive",
+              "opsecNote": "Reads public blockchain data. Wallet and coin pages need no account; following a wallet with alerts needs a free account.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "Dune Analytics",
               "type": "url",
               "url": "https://dune.com/",
