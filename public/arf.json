@@ -2060,6 +2060,26 @@
               "api": true,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "Xpaling",
+              "type": "url",
+              "url": "https://xpaling.com/",
+              "description": "Public, dated records of what a website loads and exposes, with a timeline of what changed between observations.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Citing what a site loaded on a given date and pivoting on shared script hashes, tracker IDs and wallets",
+              "input": "URL or domain",
+              "output": "Screenshots, redirect chain, scripts with SHA-256, third-party hosts, headers, certificate, DNS and a change timeline",
+              "opsec": "passive",
+              "opsecNote": "Observations run on xpaling infrastructure from the EU; public observations are listed publicly.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
