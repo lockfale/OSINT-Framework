@@ -5313,6 +5313,26 @@
               "api": true,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "IPLogs",
+              "type": "url",
+              "url": "https://iplogs.com",
+              "description": "VPN, proxy and Tor IP check with JSON API",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Check whether an address is a VPN server, proxy, Tor exit, privacy relay or datacenter address",
+              "input": "IPv4 or IPv6 address",
+              "output": "Verdict and score, the signals behind it, ASN, network range, owner and location",
+              "opsec": "active",
+              "opsecNote": "A full check can run live probes from IPLogs' servers against the address, so the target may see the connection; the lookup and bulk endpoints answer from stored data and do not probe.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
