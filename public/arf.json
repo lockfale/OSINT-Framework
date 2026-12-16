@@ -6879,6 +6879,11 @@
                   "name": "yasiv-youtube",
                   "type": "url",
                   "url": "https://yasiv.com/youtube/"
+                },
+                {
+                  "name": "PenReader (Handwriting from Pen Motion)",
+                  "type": "url",
+                  "url": "https://maxintel.org/penreader/"
                 }
               ]
             }
