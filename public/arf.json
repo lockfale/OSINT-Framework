@@ -12073,6 +12073,26 @@
               "api": true,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "Antevo Company Directory",
+              "type": "url",
+              "url": "https://antevo.co/",
+              "description": "Free company lookup for Switzerland, the United States, Germany and France. Swiss profiles show legal form, seat, UID and recent Swiss Official Gazette of Commerce (SHAB) notices, each linked to the official text. US, German and French profiles use the Global LEI Index. Each US state has a page pointing to its official business entity search.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Checking a Swiss or US company's register entry and finding the right US state business search",
+              "input": "Company name",
+              "output": "Legal name, legal form, seat or state, registration ID, links to the official register entry and gazette notices",
+              "opsec": "passive",
+              "opsecNote": "Queries go through antevo.co servers; links lead to official register sites.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
