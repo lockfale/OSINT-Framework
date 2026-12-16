@@ -990,6 +990,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "VantaPrism Cybercrime Intelligence",
+              "type": "url",
+              "url": "https://vantaprism.io/threat-report",
+              "description": "Free infostealer exposure lookup: check whether an email address, username, domain or IP appears in logs stolen by infostealer malware.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Infostealer exposure checks, compromised account detection",
+              "input": "Email address, username, domain, or IP",
+              "output": "Infected machines, exposed accounts, malware family, dates",
+              "opsec": "passive",
+              "opsecNote": "Queries an indexed database of infostealer logs. Target is not notified of lookups.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
