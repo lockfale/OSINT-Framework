@@ -6565,6 +6565,26 @@
                   "deprecated": false
                 },
                 {
+                  "name": "Kadben EXIF Viewer",
+                  "type": "url",
+                  "url": "https://kadben.com/tools/exif-viewer/",
+                  "description": "Reads camera, date, GPS, XMP and IPTC metadata (where the format carries them) from JPEG, PNG, WebP, HEIC and AVIF photos in the browser.",
+                  "status": "live",
+                  "pricing": "free",
+                  "bestFor": "Checking GPS and camera data in a photo without uploading it",
+                  "input": "Image file (JPEG, PNG, WebP, HEIC, AVIF); other formats are not read",
+                  "output": "Camera, date, GPS, XMP and IPTC metadata",
+                  "opsec": "passive",
+                  "opsecNote": "The file is read locally in the browser and is not sent to a server; GPS is shown as text; no map is loaded, so the position is not sent anywhere.",
+                  "localInstall": false,
+                  "googleDork": false,
+                  "registration": false,
+                  "editUrl": false,
+                  "api": false,
+                  "invitationOnly": false,
+                  "deprecated": false
+                },
+                {
                   "name": "Metapicz",
                   "type": "url",
                   "url": "https://metapicz.com/#landing",
