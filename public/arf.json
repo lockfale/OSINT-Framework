@@ -14767,6 +14767,26 @@
               "name": "NewsBot",
               "type": "url",
               "url": "https://getnewsbot.com/"
+            },
+            {
+              "name": "GroundTruth OSINT",
+              "type": "url",
+              "url": "https://groundtruthosint.com",
+              "description": "Free live OSINT board clustering 399 sources into the day's top global events with corroboration counts.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Monitoring the day's top global events with corroboration across sources",
+              "input": "None (live board)",
+              "output": "Clustered global events with corroboration counts",
+              "opsec": "passive",
+              "opsecNote": "Public website; visits are visible to the site operator like any web service.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
