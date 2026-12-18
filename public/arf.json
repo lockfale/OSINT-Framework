@@ -19449,6 +19449,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "Lattice (T)",
+              "type": "url",
+              "url": "https://github.com/condusing/Lattice",
+              "description": "Self-hosted OSINT workbench: username, email, phone, IP/domain and crypto lookups merged into an evidence-backed entity graph with provenance labels, cases and dossier export. Breach metadata only.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Running multi-identifier lookups locally and keeping the evidence behind every link",
+              "input": "Username, email, phone, IP address, domain, crypto address, free text, image",
+              "output": "Entity graph, source results with status, case dossiers (JSON/HTML/PDF)",
+              "opsec": "active",
+              "opsecNote": "Runs on your machine but queries third-party providers directly; optional Holehe checks can notify the address owner.",
+              "localInstall": true,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
