@@ -23356,6 +23356,21 @@
           "deprecated": false
         },
         {
+          "name": "OSIntInfo",
+          "type": "url",
+          "url": "https://osintinfo.net/",
+          "description": "Multilingual catalogue of OSINT resources and free software, organised by category",
+          "status": "active",
+          "pricing": "free",
+          "bestFor": "Finding free OSINT tools and resources by topic",
+          "input": "none",
+          "output": "links",
+          "opsec": "passive",
+          "api": false,
+          "invitationOnly": false,
+          "deprecated": false
+        },
+        {
           "name": "Open Source Intelligence Techniques",
           "type": "url",
           "url": "https://inteltechniques.com/",
