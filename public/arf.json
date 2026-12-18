@@ -12073,6 +12073,26 @@
               "api": true,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "ConsigneeHQ",
+              "type": "url",
+              "url": "https://consigneehq.com/check-an-enquiry/",
+              "description": "Checks a purchase enquiry or purchase order for warning signs and looks up the company in import records, GLEIF, UK Companies House and US, UK and UN sanctions lists.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "A first check on a company named in a trade enquiry or purchase order",
+              "input": "Email or message text, or a purchase order (PDF, JPG, PNG)",
+              "output": "Warning signs in the text and what each named source holds on the company",
+              "opsec": "passive",
+              "opsecNote": "Pasted text or an uploaded file goes to ConsigneeHQ servers and is read once by Anthropic's AI. ConsigneeHQ says it keeps neither; Anthropic may hold them for up to 30 days. ConsigneeHQ logs the company's website domain for each check, if one was named. 1 free check a day without an account.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
