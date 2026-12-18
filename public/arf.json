@@ -11133,6 +11133,26 @@
           "deprecated": false
         },
         {
+          "name": "Diplomatica Factbook",
+          "type": "url",
+          "url": "https://diplomatica.io/",
+          "description": "Open successor to the CIA World Factbook: cited facts on 261 countries, territories and oceans (government, leaders, economy, population, geography, sanctions, travel advisories), each with source, license and period. Free JSON API and MCP server.",
+          "status": "live",
+          "pricing": "free",
+          "bestFor": "Country background research with citable sources",
+          "input": "Country name or ISO code",
+          "output": "Country facts with source, license and period; rankings and comparisons",
+          "opsec": "passive",
+          "opsecNote": "Static public pages and a keyless API; no account needed.",
+          "localInstall": false,
+          "googleDork": false,
+          "registration": false,
+          "editUrl": false,
+          "api": true,
+          "invitationOnly": false,
+          "deprecated": false
+        },
+        {
           "name": "The World Bank Open Data Catalog",
           "type": "url",
           "url": "https://datacatalog.worldbank.org/",
