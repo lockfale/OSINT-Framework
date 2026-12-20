@@ -1774,6 +1774,26 @@
               "api": true,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "IntelCue Subdomain Finder",
+              "type": "url",
+              "url": "https://www.intelcue.ai/tools/subdomain-finder",
+              "description": "Free web tool that lists a domain's subdomains found in public Certificate Transparency logs, newest first, with first-seen dates and a NEW tag for hosts first seen in the last 90 days.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Spotting recently issued subdomains of a domain without installing anything",
+              "input": "Domain name",
+              "output": "Subdomains with first-seen dates and NEW tags, as a copyable list or CSV download",
+              "opsec": "passive",
+              "opsecNote": "Reads stored Certificate Transparency records and sends no traffic to the target domain. Only hosts that have had a publicly logged certificate appear.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
