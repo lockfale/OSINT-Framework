@@ -6846,6 +6846,26 @@
               "type": "folder",
               "children": [
                 {
+                  "name": "Chronos (T)",
+                  "type": "url",
+                  "url": "https://github.com/Toolbloxindex/Chronos-OSINT",
+                  "description": "Estimates when a video or audio recording started by comparing electrical hum or light flicker with historical power grid measurements. Withholds the estimate when the evidence is weak.",
+                  "status": "live",
+                  "pricing": "free",
+                  "bestFor": "Checking a proposed recording date when the original file and grid measurements for that time and region are available.",
+                  "input": "A local video or audio file and reference measurements for the relevant power grid.",
+                  "output": "An estimated UTC start time or an insufficient evidence result, with frequency plots and exportable reports.",
+                  "opsec": "passive",
+                  "opsecNote": "Analysis runs locally. The recording stays on the computer. Estimates can be wrong and cannot establish authenticity.",
+                  "localInstall": true,
+                  "googleDork": false,
+                  "registration": false,
+                  "editUrl": false,
+                  "api": false,
+                  "invitationOnly": false,
+                  "deprecated": false
+                },
+                {
                   "name": "Print YouTube StoryBoard Instructions",
                   "type": "url",
                   "url": "https://www.labnol.org/internet/print-youtube-video/28217"
