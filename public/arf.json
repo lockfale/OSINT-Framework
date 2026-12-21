@@ -990,6 +990,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "IntelFetch (R)",
+              "type": "url",
+              "url": "https://intelfetch.net/",
+              "description": "Breach data and stealer log search by email, username or domain. A found/not-found check works without an account, a free account adds search with masked previews.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Checking an email or company domain against breach data and stealer logs",
+              "input": "Email, username, domain",
+              "output": "Found or not found; with an account, matching breach and stealer log records",
+              "opsec": "passive",
+              "opsecNote": "Searches an indexed copy of leaked data. Nothing is sent to the target.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": true,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
