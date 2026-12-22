@@ -20007,6 +20007,26 @@
               "deprecated": false
             },
             {
+              "name": "SlopRadar",
+              "type": "url",
+              "url": "https://slopradar.app/",
+              "description": "Browser-based AI text detector that scores every word by how likely it is to be AI-written, flags the passages behind the result and states how sure it is and how often it gets that wrong.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Finding which words and passages in a text read as AI-written",
+              "input": "Pasted text, uploaded document or URL",
+              "output": "Per-word AI likelihood, flagged passages, confidence and error rate",
+              "opsec": "active",
+              "opsecNote": "Text is sent to SlopRadar's servers for scoring; without an account or saved history it is not kept after the check.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "TrueMedia",
               "type": "url",
               "url": "https://www.truemedia.org/",
