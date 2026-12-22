@@ -10931,6 +10931,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "CountyMapFinder",
+              "type": "url",
+              "url": "https://countymapfinder.com/",
+              "description": "Free browser-based US county, 5-digit FIPS, and multi-county ZIP lookup covering all 3,235 2024 US Census county-equivalents. Supports GPS, coordinates, street addresses, and ZIP codes with printable vector SVG, PNG, and PDF exports.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Identifying exact US county boundaries, FIPS codes, and split ZIP codes from addresses or coordinates",
+              "input": "Street address, coordinates, ZIP code, county name, or browser GPS",
+              "output": "US county or equivalent name, 5-digit FIPS code, adjacent counties, and printable map",
+              "opsec": "passive",
+              "opsecNote": "Coordinate and ZIP lookups run locally in the browser; street address geocoding queries the US Census Geocoder.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
