@@ -20027,6 +20027,26 @@
               "deprecated": false
             },
             {
+              "name": "Truth Check AI Image Detector",
+              "type": "url",
+              "url": "https://www.truth-check.com/ai-image-detector",
+              "description": "Checks whether an image shows signs of AI generation. Combines a pixel-based detector, hidden marks (Content Credentials, AI labels in metadata, OpenAI provenance signals) and a visual review of the scene.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Checking a suspicious image, including screenshots and recompressed copies without metadata",
+              "input": "Image file (JPEG, PNG, WebP)",
+              "output": "Signs of AI detected, no sign detected, or inconclusive, with the details of each check",
+              "opsec": "active",
+              "opsecNote": "The image is uploaded and analyzed through OpenAI and Sightengine, then discarded by Truth Check. Do not submit confidential images. 2 checks a week without an account.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "WasItAI",
               "type": "url",
               "url": "https://wasitai.com/",
