@@ -6710,6 +6710,26 @@
                   "url": "https://hachoir.readthedocs.io/"
                 },
                 {
+                  "name": "AI Origin Check",
+                  "type": "url",
+                  "url": "https://www.aiorigincheck.com/content-credentials-checker",
+                  "description": "Inspect signed C2PA Content Credentials in an image in the browser.",
+                  "status": "live",
+                  "pricing": "free",
+                  "bestFor": "Checking disclosed image provenance",
+                  "input": "Image file",
+                  "output": "Credential details and validation results when present",
+                  "opsec": "passive",
+                  "opsecNote": "Image processing runs locally. Missing credentials do not establish whether AI was used.",
+                  "localInstall": false,
+                  "googleDork": false,
+                  "registration": false,
+                  "editUrl": false,
+                  "api": false,
+                  "invitationOnly": false,
+                  "deprecated": false
+                },
+                {
                   "name": "C2PA Verify",
                   "type": "url",
                   "url": "https://c2paviewer.com/"
