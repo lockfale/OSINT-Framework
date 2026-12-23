@@ -14767,6 +14767,26 @@
               "name": "NewsBot",
               "type": "url",
               "url": "https://getnewsbot.com/"
+            },
+            {
+              "name": "ATHENA Glaux Intelligence",
+              "type": "url",
+              "url": "https://athenaglauxintelligence.news/",
+              "description": "Groups world news from about 1,000 outlets into events. Each event is reported by at least two independent outlets, links to its original sources and carries a risk score. Pages by country, section and maritime chokepoint.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Checking who reported an event, from which countries, and following risk by country or shipping lane",
+              "input": "Country, topic or keyword",
+              "output": "Events with their source articles, outlet and country counts, and a risk score",
+              "opsec": "passive",
+              "opsecNote": "Ordinary website visit; no account needed.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
