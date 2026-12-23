@@ -14787,6 +14787,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "The Oracle Hunters",
+              "type": "url",
+              "url": "https://theoraclehunters.com/",
+              "description": "Public record of forecasts made by central banks, governments and other public speakers. Each forecast is checked against official data when it falls due, with a scorecard per speaker and institution.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Checking what an institution or public figure forecast and whether it came true",
+              "input": "Speaker, institution or topic",
+              "output": "Statements with their sources, due dates, outcomes and scorecards",
+              "opsec": "passive",
+              "opsecNote": "Ordinary website visit; no account needed.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
