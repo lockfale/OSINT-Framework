@@ -11767,6 +11767,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "FinHot",
+              "type": "url",
+              "url": "https://finhot.wangdada8208.xyz/en/agent",
+              "description": "Free, zero-auth bilingual (EN/ZH) financial news and event intelligence hub covering China and global markets with clustered event timelines, daily/weekly/monthly briefings, RSS, REST API v1 (OpenAPI 3.1), and a remote read-only Streamable HTTP MCP server.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Tracking macro, policy, equity, and crypto news across China and global sources with no login or API key",
+              "input": "Keyword search, topic, date range, or public story ID",
+              "output": "Structured JSON/RSS/MCP news items, event timelines, and bilingual briefings with source links",
+              "opsec": "passive",
+              "opsecNote": "Read-only public news aggregation; no account, login, or API key required. Does not provide live stock quotes or trading execution.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
