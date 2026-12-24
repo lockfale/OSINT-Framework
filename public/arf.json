@@ -23148,6 +23148,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "Web Resource Ledger (R)",
+              "type": "url",
+              "url": "https://webresourceledger.com",
+              "description": "Captures a public web page as a signed, timestamped WACZ file that anyone can verify through a public link. 200 free captures a month.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Keeping a web page as evidence that others can check",
+              "input": "URL of a public web page",
+              "output": "WACZ file with screenshot, HTML, HTTP headers, signature and timestamp, plus a verification link",
+              "opsec": "active",
+              "opsecNote": "The page is loaded from the service's servers, so the site sees that visit and not yours. Anyone with a capture's link can open it.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": true,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
