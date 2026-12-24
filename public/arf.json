@@ -6879,6 +6879,26 @@
                   "name": "yasiv-youtube",
                   "type": "url",
                   "url": "https://yasiv.com/youtube/"
+                },
+                {
+                  "name": "Suprsonic Channel Follow (R)",
+                  "type": "url",
+                  "url": "https://suprsonic.ai/youtube-channel-monitoring",
+                  "description": "Follows YouTube channels and emails the timestamped transcript of each new video, or only the sentences that say a word you wait for.",
+                  "status": "live",
+                  "pricing": "freemium",
+                  "bestFor": "Knowing what is said on channels you monitor without watching each video",
+                  "input": "YouTube channel or video link, and optional words to wait for",
+                  "output": "Email with the transcript and times of each new video, as text and as a file",
+                  "opsec": "passive",
+                  "opsecNote": "Reads public videos from its own servers; the service knows which channels your account follows.",
+                  "localInstall": false,
+                  "googleDork": false,
+                  "registration": true,
+                  "editUrl": false,
+                  "api": false,
+                  "invitationOnly": false,
+                  "deprecated": false
                 }
               ]
             }
