@@ -10185,6 +10185,26 @@
           "api": true,
           "invitationOnly": false,
           "deprecated": false
+        },
+        {
+          "name": "RufnummerFinder (German)",
+          "type": "url",
+          "url": "https://www.rufnummerfinder.de/",
+          "description": "Reverse lookup for German phone numbers (+49) built on user reports that are reviewed before publication. It holds no subscriber directory data.",
+          "status": "live",
+          "pricing": "free",
+          "bestFor": "Spam and nuisance-call reputation checks for German (+49) numbers",
+          "input": "German phone number in national (030...) or +49 / 0049 notation",
+          "output": "User comments with ratings, share of spam ratings, lookup counts (total and today), area code region, number type and estimated mobile network",
+          "opsec": "passive",
+          "opsecNote": "No contact with the number. Looking up a listed number raises the public view counters on its page and can add it to the 'Letzte Suchen' (recent searches) list on the home page.",
+          "localInstall": false,
+          "googleDork": false,
+          "registration": false,
+          "editUrl": false,
+          "api": false,
+          "invitationOnly": false,
+          "deprecated": false
         }
       ]
     },
