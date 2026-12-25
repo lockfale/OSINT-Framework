@@ -8039,6 +8039,26 @@
               "deprecated": false
             },
             {
+              "name": "TikExporter",
+              "type": "url",
+              "url": "https://tikexporter.com/",
+              "description": "No-login web viewer and structured exporter for public TikTok profiles, videos, comments, stories, reposts, and time-coded transcripts (CSV, XLSX, JSON, SRT, VTT).",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Viewing public TikTok accounts and exporting comment threads or transcripts without a TikTok login",
+              "input": "Public TikTok username or video URL",
+              "output": "Public profile views and downloadable CSV, XLSX, JSON, SRT, VTT, TXT, or Markdown exports",
+              "opsec": "active",
+              "opsecNote": "Requests are routed server-side without requiring a TikTok login; video media streams from public CDNs and the site uses standard web analytics.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "TTAnon",
               "type": "url",
               "url": "https://ttanon.com/",
