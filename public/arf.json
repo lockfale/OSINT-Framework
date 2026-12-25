@@ -9823,6 +9823,26 @@
               "api": true,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "TelTally (UK)",
+              "type": "url",
+              "url": "https://teltally.com/gb/",
+              "description": "UK phone number lookup showing the number type, the area a landline code is linked to, the company Ofcom allocated the number block to, and any reports from people who received calls from it.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Finding which company a UK number block was allocated to and whether the number has been reported",
+              "input": "UK phone number",
+              "output": "Number type, area for landline codes, Ofcom block allocation with the data date, call-back charging note, and user reports",
+              "opsec": "passive",
+              "opsecNote": "Passive lookup of published Ofcom data and the site's own reports; the number is not contacted, no account is needed, and the queried number appears in the page address.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
