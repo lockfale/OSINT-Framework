@@ -18309,6 +18309,32 @@
           ]
         },
         {
+          "name": "Nano",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Nanexplorer",
+              "type": "url",
+              "url": "https://nanexplorer.com/nano",
+              "description": "Block explorer for Nano (XNO) showing accounts, blocks, balances, receivable transactions, representatives and nodes.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Nano (XNO) account and transaction lookup, including receivable funds",
+              "input": "Nano address (nano_...) or block hash",
+              "output": "Balance, representative, transaction history, receivable blocks",
+              "opsec": "passive",
+              "opsecNote": "Public ledger browsing in a web interface; no registration required.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            }
+          ]
+        },
+        {
           "name": "NFT Provenance",
           "type": "folder",
           "children": [
