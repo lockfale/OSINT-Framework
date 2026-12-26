@@ -8771,6 +8771,26 @@
           "type": "folder",
           "children": [
             {
+              "name": "ChanTrace",
+              "type": "url",
+              "url": "https://chantrace.com/",
+              "description": "Reads public Telegram channels through the t.me/s/ web preview without an account. Lists missing post numbers and checks each with Telegram's official embed (album part, hidden or deleted). RSS feeds and CSV/JSON export.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Checking which posts a public Telegram channel deleted or hid, without a Telegram account",
+              "input": "Channel username or t.me link",
+              "output": "Posts, missing post numbers with status, RSS feed, CSV/JSON",
+              "opsec": "passive",
+              "opsecNote": "Requests go from ChanTrace's servers to Telegram's public pages; the channel owner is not notified.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "Google CSE for Telegram links",
               "type": "url",
               "url": "https://cse.google.com/cse?cx=006368593537057042503:efxu7xprihg",
