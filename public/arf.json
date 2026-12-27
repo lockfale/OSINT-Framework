@@ -17381,6 +17381,26 @@
               "deprecated": false
             },
             {
+              "name": "DeepFakeCheck",
+              "type": "url",
+              "url": "https://deepfakecheck.io/",
+              "description": "Publicly accessible, no-signup deepfake and AI media detector supporting image, video, audio, and text checks (2 free checks per day).",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Screening images, video, audio, and text for signs of AI generation or manipulation",
+              "input": "Image, video, or audio files, or pasted text",
+              "output": "Detection result with supporting observations and stated uncertainty",
+              "opsec": "active",
+              "opsecNote": "Uploaded media and pasted text are submitted to the service for analysis and retained for up to 7 days before automatic deletion.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "DeepfakeDetector",
               "type": "url",
               "url": "https://github.com/TRahulsingh/DeepfakeDetector",
