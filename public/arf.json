@@ -3989,6 +3989,26 @@
               "api": false,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "QuorumProof Domain Security Audit",
+              "type": "url",
+              "url": "https://quorumproof.com/tools/domain-security-audit/",
+              "description": "Checks a domain's published DMARC, SPF, DNSSEC, CAA and SMTP TLS-RPT records, scores each one and lists what to fix.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Checking whether a domain is protected against email spoofing",
+              "input": "Domain name",
+              "output": "DMARC and SPF policy, DNSSEC and CAA status, TLS-RPT status, MX provider and suggested fixes",
+              "opsec": "passive",
+              "opsecNote": "Public DNS lookups through Google or Cloudflare DNS over HTTPS. The audited domain's web and mail servers are not contacted.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
