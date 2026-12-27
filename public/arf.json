@@ -1030,6 +1030,26 @@
           "type": "folder",
           "children": [
             {
+              "name": "WhoisGenius (R)",
+              "type": "url",
+              "url": "https://whoisgeni.us",
+              "description": "Names the organization most likely to operate a domain, including when WHOIS is redacted, and shows the evidence behind the answer. Also compares a list of domains for shared operators.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Finding a likely operator when the WHOIS record is private",
+              "input": "Domain name, or a list of domains",
+              "output": "Likely operator, verdict, confidence score and supporting evidence",
+              "opsec": "active",
+              "opsecNote": "WhoisGenius servers may request pages from the target domain. The site can see that visit.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": true,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "Domain Dossier",
               "type": "url",
               "url": "https://centralops.net/co/DomainDossier.aspx",
