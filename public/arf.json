@@ -6718,6 +6718,26 @@
                   "name": "Metadata2Go",
                   "type": "url",
                   "url": "https://www.metadata2go.com/"
+                },
+                {
+                  "name": "MetaTool EXIF & RAW Viewer",
+                  "type": "url",
+                  "url": "https://metatool.app/exif-viewer",
+                  "description": "100% browser-local, zero-upload photo metadata inspector and lossless cleaner. Extracts EXIF, GPS coordinates on an interactive map, camera serials, embedded uncropped EXIF thumbnails, IPTC/XMP, C2PA Content Credentials, ComfyUI/Stable Diffusion PNG workflows, iOS 18+ HEIC, and read-only Camera RAW headers (ARW, NEF, CR2, CR3, DNG) with local Sony/Nikon shutter count decoding. Backed by an open-source MIT verifier.",
+                  "status": "live",
+                  "pricing": "freemium",
+                  "bestFor": "Inspecting EXIF, GPS, embedded thumbnails, C2PA, and RAW metadata locally without uploading sensitive images",
+                  "input": "Image files (JPEG, PNG, WebP, HEIC, HIF, TIFF, AVIF, ARW, NEF, CR2, CR3, DNG)",
+                  "output": "Structured EXIF/GPS/IPTC/XMP/C2PA/AI metadata table, GPS map pin, embedded thumbnail preview, JSON export, and losslessly scrubbed files",
+                  "opsec": "passive",
+                  "opsecNote": "All file parsing and scrubbing runs locally in browser memory with zero image uploads (works offline after page load); only optional map tiles and address searches query OpenStreetMap.",
+                  "localInstall": false,
+                  "googleDork": false,
+                  "registration": false,
+                  "editUrl": false,
+                  "api": false,
+                  "invitationOnly": false,
+                  "deprecated": false
                 }
               ]
             },
