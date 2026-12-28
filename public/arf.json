@@ -11671,7 +11671,7 @@
             {
               "name": "SEC.gov - EDGAR",
               "type": "url",
-              "url": "https://www.sec.gov/submit-filings",
+              "url": "https://www.sec.gov/search-filings",
               "description": "The SEC's Electronic Data Gathering, Analysis, and Retrieval system provides free public access to corporate filings including 10-K, 10-Q, 8-K, and proxy statements.",
               "status": "live",
               "pricing": "free",
@@ -11681,7 +11681,7 @@
               "opsec": "passive",
               "opsecNote": "Government public database; searches do not interact with the target company.",
               "localInstall": false,
-              "googleDork": true,
+              "googleDork": false,
               "registration": false,
               "editUrl": false,
               "api": true,
