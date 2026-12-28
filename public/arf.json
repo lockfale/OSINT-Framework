@@ -18405,6 +18405,26 @@
           "type": "folder",
           "children": [
             {
+              "name": "Open Blockchain AML (T)",
+              "type": "url",
+              "url": "https://github.com/randomfish-svg/Open-Blockchain-AML",
+              "description": "Screens wallets against sanctions lists and known address labels and maps direct Bitcoin and EVM counterparties.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Distinguishing a direct sanctions match from a link to a flagged counterparty.",
+              "input": "Wallet address and network",
+              "output": "Risk scores, matched labels and a first-hop transaction graph",
+              "opsec": "passive",
+              "opsecNote": "Transfer history requests disclose the address to an external indexer. EVM history requires a provider API key.",
+              "localInstall": true,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "Blockchair",
               "type": "url",
               "url": "https://blockchair.com/",
