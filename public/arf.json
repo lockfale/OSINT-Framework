@@ -8019,6 +8019,26 @@
               "deprecated": false
             },
             {
+              "name": "EveryInfra Public Data API (R)",
+              "type": "url",
+              "url": "https://everyinfra.com/en/tiktok-api",
+              "description": "Pay-as-you-go REST and MCP API covering public TikTok, social, and ad transparency endpoints across 183 platforms with open schema documentation.",
+              "status": "live",
+              "pricing": "paid",
+              "bestFor": "Structured programmatic collection of public social and ad library records",
+              "input": "Public usernames, hashtags, advertiser names, or search keywords",
+              "output": "Structured JSON records for public profiles, posts, reviews, and ad transparency entries",
+              "opsec": "passive",
+              "opsecNote": "API requests run through the hosted endpoint rather than the investigator browser session.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": true,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "TikTok-OSINT (T)",
               "type": "url",
               "url": "https://github.com/Omicron166/TikTok-OSINT",
