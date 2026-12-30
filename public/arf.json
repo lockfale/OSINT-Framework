@@ -13059,6 +13059,26 @@
               "bestFor": "Conflict and crisis event geolocation tracking",
               "input": "Region and event filters",
               "output": "Mapped incidents with timeline and source context"
+            },
+            {
+              "name": "GeoBrief Pro (R)",
+              "type": "url",
+              "url": "https://geobrief.pro",
+              "opsec": "passive",
+              "opsecNote": "Uses open-source mapping/geospatial data and user-supplied findings; does not directly interact with the target.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": true,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false,
+              "description": "Browser-based map presentation studio for sequencing verified geolocation findings, terrain overlays, animated routes, and floating reference cards.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Presenting interactive geolocation briefings in the browser",
+              "input": "User-supplied coordinates, overlays, routes, and reference notes",
+              "output": "Interactive live map presentation"
             }
           ]
         },
