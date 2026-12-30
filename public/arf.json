@@ -4685,6 +4685,26 @@
               "deprecated": false
             },
             {
+              "name": "My IP Help",
+              "type": "url",
+              "url": "https://www.myiphelp.com/ip-lookup/",
+              "description": "IP lookup: approximate location, network owner (ISP, ASN) and a 0-100 risk score with its reasons.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Finding who runs an IP address and roughly where it is",
+              "input": "IPv4 or IPv6 address",
+              "output": "Location, ISP, ASN, VPN/proxy/Tor signals, risk score",
+              "opsec": "passive",
+              "opsecNote": "The address you look up is sent to My IP Help.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "utrace",
               "type": "url",
               "url": "https://en.utrace.de/",
