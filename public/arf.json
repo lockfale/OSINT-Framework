@@ -21964,6 +21964,26 @@
           "type": "folder",
           "children": [
             {
+              "name": "FakeXLab",
+              "type": "url",
+              "url": "https://fakexlab.com/",
+              "description": "Free fictional identity and test-data generator for names, addresses, emails, phone numbers, usernames, and test payment cards across 51 countries, with bulk JSON/CSV export and a free API.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Creating fictional personas and realistic test data for OSINT, OPSEC, and software testing",
+              "input": "Country and generator options (optional)",
+              "output": "Fictional identity and address records, exportable in bulk as JSON, CSV, SQL, XLS, or XML",
+              "opsec": "passive",
+              "opsecNote": "No account or API key required; generated identities are fictional test data with no real-person ties.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "Fake Name Generator",
               "type": "url",
               "url": "https://www.fakenamegenerator.com/",
