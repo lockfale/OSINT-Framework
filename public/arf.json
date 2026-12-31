@@ -8831,6 +8831,26 @@
               "deprecated": false
             },
             {
+              "name": "TGDen",
+              "type": "url",
+              "url": "https://tgden.com/en",
+              "description": "Search engine for public Telegram chats, channels and bots, with search over messages people post in public chats.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Finding public Telegram chats and channels by topic, country or city",
+              "input": "Keyword, topic, place, or Telegram username",
+              "output": "Matching chats, channels and messages with links to the originals on t.me",
+              "opsec": "passive",
+              "opsecNote": "Searches run against the tgden.com index, so the target chat is not contacted. The query itself is visible to tgden.com.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "TGStat",
               "type": "url",
               "url": "https://tgstat.com/",
