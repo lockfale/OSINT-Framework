@@ -20973,6 +20973,26 @@
               "url": "https://www.cve.org/"
             },
             {
+              "name": "ResilientX Security Community",
+              "type": "url",
+              "url": "https://community.resilientx.com/",
+              "description": "Free CVE search that puts CVSS, EPSS, CISA KEV and the EU's exploited status (EUVD) on one page, with lookup by vendor, product, package, CPE and weakness.",
+              "status": "live",
+              "pricing": "free",
+              "bestFor": "Checking whether a CVE is being exploited and how urgent it is",
+              "input": "CVE ID, keyword, vendor, product, package, or CPE",
+              "output": "CVE details, severity, exploit probability, exploited status, affected products, references",
+              "opsec": "passive",
+              "opsecNote": "Lookups query ResilientX Security's own copy of public data, so nothing touches the target. No account needed. Offers an API.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "OWASP",
               "type": "url",
               "url": "https://www.owasp.org/index.php/Main_Page"
