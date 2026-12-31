@@ -8039,6 +8039,26 @@
               "deprecated": false
             },
             {
+              "name": "TikExporter",
+              "type": "url",
+              "url": "https://tikexporter.com/tiktok-viewer",
+              "description": "No-login browser tool for inspecting public TikTok profiles, exporting up to 100 free public comments and replies per video to Excel-safe .xlsx/CSV/JSON, and extracting 1 free daily timestamped video transcript.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Reading public TikTok profiles, exporting Excel-safe comment threads (19-digit IDs locked as text), and extracting timestamped transcripts without a TikTok account",
+              "input": "TikTok username, profile URL, or public video URL",
+              "output": "Public profile metadata, video captions, .xlsx/CSV/JSON comment exports, and TXT/SRT/VTT/JSON transcripts",
+              "opsec": "passive",
+              "opsecNote": "No TikTok login or browser extension required; lookups run server-side without loading TikTok tracking scripts in the user browser.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "TTAnon",
               "type": "url",
               "url": "https://ttanon.com/",
