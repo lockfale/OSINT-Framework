@@ -2060,6 +2060,26 @@
               "api": true,
               "invitationOnly": false,
               "deprecated": false
+            },
+            {
+              "name": "dns.pizza",
+              "type": "url",
+              "url": "https://dns.pizza/",
+              "description": "Authoritative DNS diagnostic suite that queries every listed nameserver directly to detect split-brain zones, stale SOA serials, dangling cloud IPs, domain infrastructure links, and email/TLS posture.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Authoritative nameserver agreement, dangling IP checks, and DNS/domain diagnostics",
+              "input": "Domain name",
+              "output": "Per-nameserver DNS records, SOA serials, dangling IP status, email authentication, TLS, and domain connections",
+              "opsec": "passive",
+              "opsecNote": "Performs public DNS, RDAP, and Certificate Transparency lookups; no login required for free diagnostic tools.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
             }
           ]
         },
